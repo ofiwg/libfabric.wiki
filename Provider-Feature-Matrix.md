@@ -52,7 +52,7 @@ O = optional mode bit
 | **Modes**                  | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | `FI_CONTEXT`               |  ?  |  R  |  R  |   R   |         |       |   O    |
-| `FI_LOCAL_MR`              |  ?  |  R  |  R  |   R   |         |   R   |   R    |
+| `FI_LOCAL_MR`              |  ?  |  R  |     |       |         |   R   |   R    |
 | `FI_MSG_PREFIX`            |  ?  |     |     |       |         |   R   |        |
 | `FI_ASYNC_IOV`             |  ?  |     |     |       |         |       |        |
 | `FI_RX_CQ_DATA`            |  ?  |     |     |       |         |       |   R    |
