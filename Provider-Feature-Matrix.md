@@ -21,8 +21,8 @@ The tables below indicate which features are supported by which in-tree libfabri
 | `FI_RMA`                   |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
 | `FI_TAGGED`                |     |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
 | `FI_ATOMIC`                |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
-| `FI_NAMED_RX_CTX`          |     |     |     |  ✓   |   ✓     |  :x:  |        |
-| `FI_DIRECTED_RECV`         |     |     |     |  ✓   |   ✓     |  :x:  |        |
+| `FI_NAMED_RX_CTX`          |     |     | :x:  | :x:   |   ✓     |  :x:  |        |
+| `FI_DIRECTED_RECV`         |     |     | :x:  |  ✓   |   ✓     |  :x:  |        |
 | `FI_READ`                  |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
 | `FI_WRITE`                 |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
 | `FI_SEND`                  |     |     |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
@@ -32,22 +32,22 @@ The tables below indicate which features are supported by which in-tree libfabri
 
 | **Secondary Capabilities** | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MULTI_RECV`            |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
-| `FI_SOURCE`                |     |     |     |       |   ✓     |   ✓   |        |
-| `FI_RMA_EVENT`             |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
-| `FI_TRIGGER`               |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
-| `FI_FENCE`                 |     |     |     |       |   ✓     |  :x:  |        |
+| `FI_MULTI_RECV`            |     |     |  ✓  |  ✓  |   ✓     |  :x:  |        |
+| `FI_SOURCE`                |     |     | :x:  |  ✓  |   ✓     |   ✓   |        |
+| `FI_RMA_EVENT`             |     |     |  ✓  |  ✓  |   ✓     |  :x:  |        |
+| `FI_TRIGGER`               |     |     |  ✓  |  ✓  |   ✓     |  :x:  |        |
+| `FI_FENCE`                 |     |     | :x:  | :x:  |   ✓     |  :x:  |        |
 
 | **Modes**                  | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_CONTEXT`               | :x: |  ✓  |  ✓  |   ✓   |  :x:    |  :x:  |   ✓    |
-| `FI_LOCAL_MR`              | :x: | \*  | \*  |  \*   |  :x:    |   ✓   |  \*    |
+| `FI_CONTEXT`               | :x: |  ✓ |  ✓ |   ✓  |  :x:    |  :x:  |   ✓    |
+| `FI_LOCAL_MR`              | :x: | \*  |  ✓ |   ✓  |  :x:    |   ✓   |  \*    |
 | `FI_MSG_PREFIX`            | :x: | :x: | :x: |  :x:  |  :x:    |   ✓   |  :x:   |
 | `FI_ASYNC_IOV`             | :x: | :x: | :x: |  :x:  |  :x:    |  :x:  |  :x:   |
 | `FI_RX_CQ_DATA`            | :x: | :x: | :x: |  :x:  |  :x:    |  :x:  |   ✓    |
 
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_EP_DGRAM`              |  ✓  | :x: | :x: |  :x:  |   ✓     |   ✓   |   :x: |
-| `FI_EP_MSG`                |  ✓  | :x: | :x: |  :x:  |   ✓     |  \*   |    ✓  |
-| `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓   |   ✓     |  \*   |    \*  |
+| `FI_EP_DGRAM`              |  ✓  | :x: |  ✓ |   ✓  |   ✓     |   ✓   |   :x: |
+| `FI_EP_MSG`                |  ✓  | :x: | :x: |  :x: |   ✓     |  \*   |    ✓  |
+| `FI_EP_RDM`                |  ✓  |  *  |  ✓ |  ✓   |   ✓     |  \*   |    \*  |
