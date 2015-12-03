@@ -29,30 +29,30 @@ O = optional mode bit
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | `FI_MSG`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     |   ✓   |   ✓    |
-| `FI_RMA`                   |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
-| `FI_TAGGED`                |  ?  |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
-| `FI_ATOMIC`                |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
-| `FI_NAMED_RX_CTX`          |  ?  | :x: | :x: | :x:   |   ✓     |  :x:  |        |
-| `FI_DIRECTED_RECV`         |  ?  | :x: | :x: |  ✓   |   ✓     |  :x:  |        |
-| `FI_READ`                  |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
-| `FI_WRITE`                 |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
-| `FI_SEND`                  |  ?  | :x: |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
-| `FI_RECV`                  |  ?  | :x: |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
-| `FI_REMOTE_READ`           |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
-| `FI_REMOTE_WRITE`          |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_RMA`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
+| `FI_ATOMIC`                |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
+| `FI_NAMED_RX_CTX`          |  :x:  | :x: | :x: | :x:   |   ✓     |  :x:  |        |
+| `FI_DIRECTED_RECV`         |  ✓  | :x: | :x: |  ✓   |   ✓     |  :x:  |        |
+| `FI_READ`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_WRITE`                 |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_SEND`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
+| `FI_RECV`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
+| `FI_REMOTE_READ`           |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_REMOTE_WRITE`          |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
 
 | **Secondary Capabilities** | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MULTI_RECV`            |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
-| `FI_SOURCE`                |  ?  | :x: | :x: |  ✓   |   ✓     |   ✓   |  :x:   |
-| `FI_RMA_EVENT`             |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
-| `FI_TRIGGER`               |  ?  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
-| `FI_FENCE`                 |  ?  | :x: | :x: |  :x:  |   ✓     |  :x:  |  ?    |
+| `FI_MULTI_RECV`            |  :x: | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
+| `FI_SOURCE`                |  ✓ | :x: | :x: |  ✓   |   ✓     |   ✓   |  :x:   |
+| `FI_RMA_EVENT`             |  ✓ | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
+| `FI_TRIGGER`               |  :x: | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
+| `FI_FENCE`                 |  ✓ | :x: | :x: |  :x:  |   ✓     |  :x:  |  ?    |
 
 | **Modes**                  | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_CONTEXT`               |  ?  |  R  |  R  |   R   |         |       |   O    |
-| `FI_LOCAL_MR`              |  ?  |  R  |     |       |         |   R   |   R    |
-| `FI_MSG_PREFIX`            |  ?  |     |     |       |         |   R   |        |
-| `FI_ASYNC_IOV`             |  ?  |     |     |       |         |       |        |
-| `FI_RX_CQ_DATA`            |  ?  |     |     |       |         |       |   R    |
+| `FI_CONTEXT`               |    |  R  |  R  |   R   |         |       |   O    |
+| `FI_LOCAL_MR`              |    |  R  |     |       |         |   R   |   R    |
+| `FI_MSG_PREFIX`            |    |     |     |       |         |   R   |        |
+| `FI_ASYNC_IOV`             |    |     |     |       |         |       |        |
+| `FI_RX_CQ_DATA`            |    |     |     |       |         |       |   R    |
