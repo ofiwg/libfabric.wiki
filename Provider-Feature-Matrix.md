@@ -17,25 +17,25 @@ The tables below indicate which features are supported by which in-tree libfabri
 
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MSG`                   | ✓   |  ✓  |  ✓  |   ✓   |   ✓     |   ✓   |   ✓    |
-| `FI_RMA`                   |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_TAGGED`                |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_ATOMIC`                |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_NAMED_RX_CTX`          |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_DIRECTED_RECV`         |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_READ`                  |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_WRITE`                 |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_SEND`                  |     |     |     |       |   ✓     |  \*   |        |
-| `FI_RECV`                  |     |     |     |       |   ✓     |  \*   |        |
-| `FI_REMOTE_READ`           |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_REMOTE_WRITE`          |     |     |     |       |   ✓     |  :x:  |        |
+| `FI_MSG`                   | ✓   |     | ✓   |  ✓  |   ✓     |   ✓   |   ✓    |
+| `FI_RMA`                   |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_TAGGED`                |     |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   *    |
+| `FI_ATOMIC`                |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   *    |
+| `FI_NAMED_RX_CTX`          |     |     |     |  ✓   |   ✓     |  :x:  |        |
+| `FI_DIRECTED_RECV`         |     |     |     |  ✓   |   ✓     |  :x:  |        |
+| `FI_READ`                  |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_WRITE`                 |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_SEND`                  |     |     |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
+| `FI_RECV`                  |     |     |  ✓  |  ✓   |   ✓     |  \*   |   ✓    |
+| `FI_REMOTE_READ`           |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_REMOTE_WRITE`          |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
 
 | **Secondary Capabilities** | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MULTI_RECV`            |     |     |     |       |   ✓     |  :x:  |        |
+| `FI_MULTI_RECV`            |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
 | `FI_SOURCE`                |     |     |     |       |   ✓     |   ✓   |        |
-| `FI_RMA_EVENT`             |     |     |     |       |   ✓     |  :x:  |        |
-| `FI_TRIGGER`               |     |     |     |       |   ✓     |  :x:  |        |
+| `FI_RMA_EVENT`             |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
+| `FI_TRIGGER`               |     |     |  ✓  |   ✓   |   ✓     |  :x:  |        |
 | `FI_FENCE`                 |     |     |     |       |   ✓     |  :x:  |        |
 
 | **Modes**                  | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
@@ -49,5 +49,5 @@ The tables below indicate which features are supported by which in-tree libfabri
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | `FI_EP_DGRAM`              |  ✓  |     |     |       |   ✓     |   ✓   |        |
-| `FI_EP_MSG`                |  ✓  |     |     |       |   ✓     |  \*   |        |
-| `FI_EP_RDM`                |  ✓  |     |     |       |   ✓     |  \*   |        |
+| `FI_EP_MSG`                |  ✓  |     |     |       |   ✓     |  \*   |    ✓   |
+| `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓    |   ✓     |  \*   |   *    |
