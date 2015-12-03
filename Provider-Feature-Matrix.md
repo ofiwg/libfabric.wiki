@@ -23,7 +23,7 @@ O = optional mode bit
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | `FI_EP_DGRAM`              |  :x: | :x: |  ✓ |   ✓   |   ✓     |   ✓   |   :x: |
-| `FI_EP_MSG`                |  ✓  | :x: | :x: |  :x:  |   ✓     |  \*   |    ✓  |
+| `FI_EP_MSG`                |  :x:  | :x: | :x: |  :x:  |   ✓     |  \*   |    ✓  |
 | `FI_EP_RDM`                |  ✓  |  *  |  ✓ |  ✓    |   ✓     |  \*   |    \*  |
 
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
