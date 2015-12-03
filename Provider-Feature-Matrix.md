@@ -17,10 +17,10 @@ The tables below indicate which features are supported by which in-tree libfabri
 
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MSG`                   | ✓   |     | ✓   |  ✓  |   ✓     |   ✓   |   ✓    |
+| `FI_MSG`                   | ✓   |     |  ✓ |  ✓  |   ✓     |   ✓   |   ✓    |
 | `FI_RMA`                   |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
-| `FI_TAGGED`                |     |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   *    |
-| `FI_ATOMIC`                |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   *    |
+| `FI_TAGGED`                |     |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
+| `FI_ATOMIC`                |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
 | `FI_NAMED_RX_CTX`          |     |     |     |  ✓   |   ✓     |  :x:  |        |
 | `FI_DIRECTED_RECV`         |     |     |     |  ✓   |   ✓     |  :x:  |        |
 | `FI_READ`                  |     |     |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
@@ -48,6 +48,6 @@ The tables below indicate which features are supported by which in-tree libfabri
 
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_EP_DGRAM`              |  ✓  |     |     |       |   ✓     |   ✓   |        |
-| `FI_EP_MSG`                |  ✓  |     |     |       |   ✓     |  \*   |    ✓   |
-| `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓    |   ✓     |  \*   |   *    |
+| `FI_EP_DGRAM`              |  ✓  | :x: | :x: |  :x:  |   ✓     |   ✓   |   :x: |
+| `FI_EP_MSG`                |  ✓  | :x: | :x: |  :x:  |   ✓     |  \*   |    ✓  |
+| `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓   |   ✓     |  \*   |    \*  |
