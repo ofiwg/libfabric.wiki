@@ -56,3 +56,8 @@ O = optional mode bit
 | `FI_MSG_PREFIX`            |     |     |     |       |         |   R   |        |
 | `FI_ASYNC_IOV`             |     |     |     |       |         |       |        |
 | `FI_RX_CQ_DATA`            |     |     |     |       |         |       |   R    |
+
+| **Memory Registration Modes** | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
+| ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
+| `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  |   ✓   |    ✓    |   ✓   |   ✓    |
+| `FI_MR_SCALABLE`              | :x: | :x: |  ✓  |   ✓   |    ✓    |  :x:  |  :x:   |
