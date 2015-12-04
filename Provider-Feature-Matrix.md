@@ -29,7 +29,7 @@ O = optional mode bit
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | `FI_MSG`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     |   ✓   |   ✓    |
-| `FI_RMA`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   ✓    |
+| `FI_RMA`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   \*    |
 | `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
 | `FI_ATOMIC`                |  ✓  | :x: |  ✓  |  ✓   |   ✓     |  :x:  |   \*   |
 | `FI_NAMED_RX_CTX`          |  :x:  | :x: | :x: | :x:   |   ✓     |  :x:  |        |
