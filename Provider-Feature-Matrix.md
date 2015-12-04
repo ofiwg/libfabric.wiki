@@ -47,7 +47,7 @@ O = optional mode bit
 | `FI_SOURCE`                |  ✓ | :x: | :x: |  ✓   |   ✓     |   ✓   |  :x:   |
 | `FI_RMA_EVENT`             |  * | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
 | `FI_TRIGGER`               |  :x: | :x: |  ✓  |  ✓   |   ✓     |  :x:  |  :x:   |
-| `FI_FENCE`                 |  ✓ | :x: | :x: |  :x:  |   ✓     |  :x:  |  ?    |
+| `FI_FENCE`                 |  ✓ | :x: | :x: |  :x:  |   ✓     |  :x:  |  :x:    |
 
 | **Modes**                  | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
