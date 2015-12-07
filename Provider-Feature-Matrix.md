@@ -32,8 +32,8 @@ O = optional mode bit
 | `FI_RMA`                   |  ✓  | :x: |  ✓  |  ✓    |   ✓     |  :x:  |   \*   |
 | `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓    |   ✓     |  :x:  |   \*   |
 | `FI_ATOMIC`                |  ✓  | :x: |  ✓  |  ✓    |   ✓     |  :x:  |   \*   |
-| `FI_NAMED_RX_CTX`          | :x: | :x: | :x: | :x:   |   ✓     |  :x:  |        |
-| `FI_DIRECTED_RECV`         |  ✓  | :x: | :x: |  ✓    |   ✓     |  :x:  |        |
+| `FI_NAMED_RX_CTX`          | :x: | :x: | :x: | :x:   |   ✓     |  :x:  |   ?    |
+| `FI_DIRECTED_RECV`         |  ✓  | :x: | :x: |  ✓    |   ✓     |  :x:  |   ?    |
 | `FI_READ`                  |  ✓  | :x: |  ✓  |  ✓    |   ✓     |  :x:  |   ✓    |
 | `FI_WRITE`                 |  ✓  | :x: |  ✓  |  ✓    |   ✓     |  :x:  |   ✓    |
 | `FI_SEND`                  |  ✓  | :x: |  ✓  |  ✓    |   ✓     |  \*   |   ✓    |
