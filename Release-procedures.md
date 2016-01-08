@@ -56,4 +56,6 @@ Make sure that each of the following items are done before publishing a new tarb
   * Add links to the new libfabric and fabtests release tarballs
   * Add link for the man pages for this release
 * Back in the `master` branch, `git tag -a` both libfabric and fabtests
+* Close the relevant Github milestone in `ofiwg/libfabric` and `ofiwg/fabtests`
+* Ensure that new Github milestones exist in `ofiwg/libfabric` and `ofiwg/fabtests` for the next release
 * Send an email to the `ofiwg` mailing list announcing the release
