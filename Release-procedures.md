@@ -8,6 +8,8 @@ Make sure that each of the following items are done before publishing a new tarb
   * Update the version number in `configure.ac` to the final release version
     * All version numbers must be 3 digits: `X.Y.Z` (even if Z is 0).
   * Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
+    * Pro tip: `git log --stat --no-merges > log.txt`
+    * Examine this file and look for changes to files in `src/` and `include`/ to help determine if the `c:r:a` version values need to change
   * Update all documentation files (especially including dates and version numbers), including:
     * `NEWS.md`
     * `README.md`
@@ -32,6 +34,8 @@ Make sure that each of the following items are done before publishing a new tarb
 * Ensure fabtests `make distcheck` passes
 * Build and install fabtests (with the newly-installed libfabric)
 * Ensure all providers pass all tests
+* Change `LD_LIBRARY_PATH` to point to an installation of the prior release
+* Re-run all fabtests and ensure that they still pass
 
 ## Test packaging
 
