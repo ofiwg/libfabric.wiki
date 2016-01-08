@@ -1,0 +1,55 @@
+It's time to release -- woo hoo!
+
+Make sure that each of the following items are done before publishing a new tarball:
+
+## Make a perfect tarball
+
+* For libfabric:
+  * Update the version number in `configure.ac` to the final release version
+    * All version numbers must be 3 digits: `X.Y.Z` (even if Z is 0).
+  * Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
+  * Update all documentation files (especially including dates and version numbers), including:
+    * `NEWS.md`
+    * `README.md`
+    * `AUTHORS`
+    * `man/fi_<providers>.7.md`
+    * Update the years in the copyright notices in `COPYING`
+    * ...any other doc files that may not be included in this list
+* For fabtests:
+  * Update the version number in `configure.ac` to the final release version
+  * Update all documentation files (especially including dates and version numbers):
+    * `README`
+    * `README.md`
+    * `AUTHORS`
+    * Update the years in the copyright notices in `COPYING`
+    * ...any other doc files that may not be included in this list
+
+## Ensure that the tarball actually works
+
+* Ensure libfabric `make distcheck` passes
+* Build and install libfabric
+  * Check that the version number and release date is correct in the installed man pages
+* Ensure fabtests `make distcheck` passes
+* Build and install fabtests (with the newly-installed libfabric)
+* Ensure all providers pass all tests
+
+## Test packaging
+
+* Ensure that building a libfabric source RPM works on a RHEL system
+* Ensure that building the libfabric binary RPMs (`libfabric` and `libfabric-devel`) work on a RHEL system
+* Install both RPMs on an RHEL system
+* Test building and running fabtests against the RPM-installed libfabric
+* Test building a libfabric-based program with the output from `pkg-config` with the RPM-installed `libfabric.pc`
+* Uninstall `libfabric-devel` and ensure libfabric programs still run correctly
+
+## Do the release
+
+* Copy the final `.tar.gz` and `.tar.bz2` tarballs to www.openfabrics.org
+* Copy the `man/*.[0-9].md` files from *exactly* the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
+  * Put them in `vX.Y.Z/man/`
+  * Also put an `index.md` file in that directory (copy one from the prior releases and edit it to reflect this version, and add/remove any man pages as relevant for this release)
+* Update the main `index.md` page:
+  * Add links to the new libfabric and fabtests release tarballs
+  * Add link for the man pages for this release
+* Back in the `master` branch, `git tag -a` both libfabric and fabtests
+* Send an email to the `ofiwg` mailing list announcing the release
