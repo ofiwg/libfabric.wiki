@@ -21,9 +21,9 @@ Once you are ready to send in some code, there a few housekeeping items you shou
 * Explain anything non-obvious in code comments.  This is especially true of locking changes.
 * This is a shared library that utilizes the [libtool numbering scheme](http://www.sourceware.org/autobook/autobook/autobook_91.html).  Familiarize yourself with libtool and the requirements that warrant a bump in libtool versions and if your changes meet those requirements, clearly spell out why you think we need to rev the library ABI version for your changes.
 * Test your changes, and prior to submission, rebase your work on the tip of the tree and test again just to make sure it still applies/works in case the head of the repo has changed since you started your work.
-* Either push your work to your local fork and issue a pull request, or send your patch set to the mailing list for review.
+* Either push your work to your local fork and issue a pull request (preferred method), or send your patch set to the mailing list for review.
 * Follow good git change practices.  There are many sites that have spelled this out in [great detail](http://sethrobertson.github.io/GitBestPractices/), but it basically boils down to these key items:
     1. All changes should be self contained, meaning that the code should both compile and work before the change and after the change.
     2. All changes should be a single change.  Don't mix a locking fix and typo corrections and feature enhancement into a single change.
     3. The first line of your commit message is the line used when viewing the shortlog.  Keep that line short and make it a succinct summary of your changes.  Skip one line, then write a detailed change log that explains your work in sufficient detail that it can be easily followed.
-* Prepare to have your work reviewed and to possibly be asked to rework it, or to have it rejected.  Don't take it personally, it's part of what makes open source software higher quality than it otherwise might be.  We all benefit from constructive criticism from time to time ;-)
+* Prepare to have your work reviewed and to possibly be asked to rework it, or to have it rejected.  Don't take it personally, we've all been there.  It's part of what makes open source software higher quality than it otherwise might be.  We all benefit from constructive criticism from time to time ;-)
