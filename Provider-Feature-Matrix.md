@@ -22,7 +22,7 @@ O = optional mode bit
 
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_EP_DGRAM`              |  :x:| :x: |  ✓  |   ✓  |   ✓     |   ✓   |  :x:   |
+| `FI_EP_DGRAM`              |  ✓  | :x: |  ✓  |   ✓  |   ✓     |   ✓   |  :x:   |
 | `FI_EP_MSG`                |  :x:| :x: | :x: |  :x:  |   ✓     |  \*   |   ✓    |
 | `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓   |   ✓     |  \*   |   \*   |
 
@@ -43,7 +43,7 @@ O = optional mode bit
 
 | **Secondary Capabilities** | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| `FI_MULTI_RECV`            | :x: | :x: |  ✓  |  ✓    |   ✓    |  :x:  |  :x:   |
+| `FI_MULTI_RECV`            |  ✓  | :x: |  ✓  |  ✓    |   ✓    |  :x:  |  :x:   |
 | `FI_SOURCE`                |  ✓  | :x: | :x: |  ✓    |   ✓    |   ✓   |  :x:  |
 | `FI_RMA_EVENT`             |  *  | :x: |  ✓  |  ✓    |   ✓    |  :x:  |  :x:   |
 | `FI_TRIGGER`               | :x: | :x: |  ✓  |  ✓    |   ✓    |  :x:  |  :x:   |
