@@ -64,4 +64,4 @@ O = optional mode bit
 
 | **Additional Features**       | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
-| FABRIC_DIRECT supported       |  ✓  | :x: | :x: |  :x:  |   :x:   |  :x:  | :x:    |
+| FABRIC_DIRECT                 |  ✓  | :x: | :x: |  :x:  |   :x:   |  :x:  | :x:    |
