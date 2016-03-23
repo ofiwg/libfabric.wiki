@@ -65,3 +65,5 @@ O = optional mode bit
 | **Additional Features**       | gni | mxm | psm |  psm2 | sockets | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:-----:|:------:|
 | FABRIC_DIRECT                 |  ✓  | :x: | :x: |  :x:  |   :x:   |  :x:  | :x:    |
+| FI_RM_ENABLED                 |  ✓  |  ✓  |  ✓  |   ✓   |    ✓    |  :x:  |  ✓     |
+| Scalable endpoints            | :x: |  ?  |  ?  |   ?   |    ✓    |   ?   |  ?     |
