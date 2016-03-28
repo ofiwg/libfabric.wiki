@@ -13,6 +13,7 @@ Make sure that each of the following items are done before publishing a new tarb
   * Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
     * Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
     * Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
+  * Update the release date in `NEWS.md`
   * Update all documentation files (especially including dates and version numbers), including:
     * Provider Feature Matrix (when completed snapshot to "Provider Feature Matrix vX.X.X")
     * `NEWS.md`, including link to "Provider Feature Matrix vX.X.X"
