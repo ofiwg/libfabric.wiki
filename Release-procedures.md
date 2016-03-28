@@ -15,7 +15,7 @@ Make sure that each of the following items are done before publishing a new tarb
     * Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
   * Update the release date in `NEWS.md`
   * Update all documentation files (especially including dates and version numbers), including:
-    * Provider Feature Matrix (when completed snapshot to "Provider Feature Matrix vX.X.X")
+    * [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix) (when completed snapshot to "Provider Feature Matrix vX.X.X")
     * `NEWS.md`, including link to "Provider Feature Matrix vX.X.X"
     * `README.md`
     * `AUTHORS`
