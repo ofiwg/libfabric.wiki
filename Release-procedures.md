@@ -68,5 +68,5 @@ Make sure that each of the following items are done before publishing a new tarb
 
 * Update the libfabric and fabtests version numbers in `configure.ac` and `include/rdma/fabric.h` to be the next version, but with an `a1` suffix (i.e., alpha version 1).
   * E.g., if you just released v1.3.0, update the version to be v1.4.0a1.
-* Update scripting to put new nightly tarballs in the new version directory
-  * E.g., in http://www.openfabrics.org/downloads/ofiwg/nightly_tarballs/v1.4.x/
+* Update crontab to put new nightly tarballs in the new version directory
+  * E.g., in `.../ofiwg/nightly_tarballs/v1.4.x/`
