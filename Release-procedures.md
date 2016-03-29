@@ -65,7 +65,7 @@ Make sure that each of the following items are done before publishing a new tarb
 * Ensure that new Github milestones exist in `ofiwg/libfabric` and `ofiwg/fabtests` for the next release
 * Send an email to the `ofiwg` mailing list announcing the release
 
-## Post release
+## After the release
 
 * Update the libfabric and fabtests version numbers in `configure.ac` and `include/rdma/fabric.h` to be the next version, but with an `a1` suffix (i.e., alpha version 1).
   * E.g., if you just released v1.3.0, update the version to be v1.4.0a1.
