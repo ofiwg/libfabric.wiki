@@ -30,6 +30,8 @@ Make sure that each of the following items are done before publishing a new tarb
     * `AUTHORS`
     * Update the years in the copyright notices in `COPYING`
     * ...any other doc files that may not be included in this list
+* Make final `libfabric-x.y.z.tar.gz` and `libfabric-x.y.z.bz2` tarballs
+* Make final `fabtests-x.y.z.tar.gz` and `fabtests-x.y.z.bz2` tarballs
 
 ## Ensure that the tarball actually works
 
