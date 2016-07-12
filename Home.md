@@ -4,7 +4,7 @@ The libfabric project is intended to be a user space library that provides a com
 
 # Who We Are
 
-We are an independent group of people that saw a common need for a new user space API for RMDA programming that is not so strictly tied to the InfiniBand Verbs API abstraction.  We include hardware vendors, software vendors, and consumers from a wide variety of fields and vertical interests.
+We are an independent group of people that saw a common need for a new user space API for RDMA programming that is not so strictly tied to the InfiniBand Verbs API abstraction.  We include hardware vendors, software vendors, and consumers from a wide variety of fields and vertical interests.
 
 # How To Contribute
 
