@@ -67,3 +67,4 @@ O = optional mode bit
 | FABRIC_DIRECT                 |  ✓  | :x: | :x: |  :x:  |   ✓     | :x: |  :x: |  :x:   |
 | FI_RM_ENABLED                 |  ✓  |  ✓  |  ✓ |   ✓   |    ✓    | ✓  |  :x:  |  \*    |
 | Scalable endpoints            | :x: | :x: | :x: |  :x:  |    ✓    | :x: |  :x:  |  :x:   |
+| Counters                      |  ?  |  ?  |   ✓ |   ✓   |    ✓    | :x: |  :x: |  :x:   |
