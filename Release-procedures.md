@@ -13,6 +13,8 @@ Make sure that each of the following items are done before publishing a new tarb
   * Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
     * Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
     * Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
+    * Pro tip: run `git log <last_version_tag>..HEAD -- include/rdma`
+    * Will show all changes to the external header files since the last release.  The last_version_tag should be similar to `v1.3.0`
   * Update all documentation files (especially including dates and version numbers), including:
     * Update the [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix) (PFM) for this release
     * Add a link to this version's PFM on the main PFM wiki page
