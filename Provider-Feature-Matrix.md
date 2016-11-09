@@ -1,8 +1,8 @@
-# Provider feature matrixes
+# Provider feature matrices
 
 Tables are provided to show what level of conformance each provider supported at each official release:
 
-Upcoming releases:
+Latest release:
 
 * [Libfabric v1.4.0](Provider-Feature-Matrix-v1.4.0)
 
