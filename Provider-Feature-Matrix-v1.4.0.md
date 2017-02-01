@@ -1,5 +1,3 @@
-# THIS WILL LIKELY CHANGE BEFORE THE FINAL V1.4.0 RELEASE
-
 The tables below indicate which features are supported by which in-tree libfabric providers.  Please update the tables as appropriate if you see a box that hasn't been assessed or an incorrect mark in one of the boxes.
 
 
