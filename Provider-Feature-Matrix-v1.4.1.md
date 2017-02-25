@@ -23,7 +23,7 @@ O = optional mode bit
 | **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
 | `FI_EP_DGRAM`              |  ✓  | :x: |  ✓  |   ✓  |   ✓     |  ✓  |   ✓   |  :x:   |
-| `FI_EP_MSG`                | :x: | :x: | :x: |  :x:  |   ✓     | :x: |  \*   |   ✓    |
+| `FI_EP_MSG`                |  ✓  | :x: | :x: |  :x:  |   ✓     | :x: |  \*   |   ✓    |
 | `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓   |   ✓     | :x: |  \*   |   \*   |
 
 | **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | udp |usnic | verbs  |
@@ -66,5 +66,5 @@ O = optional mode bit
 | ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
 | FABRIC_DIRECT                 |  ✓  | :x: | :x: |  :x:  |   ✓     | :x: |  :x: |  :x:   |
 | FI_RM_ENABLED                 |  ✓  |  ✓  |  ✓ |   ✓   |    ✓    | ✓  |  :x:  |  \*    |
-| Scalable endpoints            | :x: | :x: | :x: |  :x:  |    ✓    | :x: |  :x:  |  :x:   |
+| Scalable endpoints            |  ✓  | :x: | :x: |  :x:  |    ✓    | :x: |  :x:  |  :x:   |
 | Counters                      |  ✓  | :x: |   ✓ |   ✓   |    ✓    | :x: |  :x:   |  \*    |
