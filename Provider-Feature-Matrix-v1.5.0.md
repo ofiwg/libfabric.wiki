@@ -22,34 +22,34 @@ O = optional mode bit
 
 ***
 
-| **Endpoint Types**         | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
-| -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
-| `FI_EP_DGRAM`              |  ✓  | :x: |  ✓  |   ✓  |   ✓     |  ✓  |   ✓   |  :x:   |
-| `FI_EP_MSG`                | ✓ | :x: | :x: |  :x:  |   ✓     | :x: |  \*   |   ✓    |
-| `FI_EP_RDM`                |  ✓  |  *  |  ✓  |  ✓   |   ✓     | :x: |  \*   |   \*   |
+| **Endpoint Types**         | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
+| -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
+| `FI_EP_DGRAM`              | :x: |  ✓  | :x: |  ✓  |   ✓  |   ✓     |  ✓  |   ✓   |  :x:   |
+| `FI_EP_MSG`                | :x: | ✓ | :x: | :x: |  :x:  |   ✓     | :x: |  \*   |   ✓    |
+| `FI_EP_RDM`                |  ✓  |  ✓  |  *  |  ✓  |  ✓   |   ✓     | :x: |  \*   |   \*   |
 
-| **Primary Capabilities**   | gni | mxm | psm |  psm2 | sockets | udp |usnic | verbs  |
-| -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
-| `FI_MSG`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |   ✓   |   ✓   |
-| `FI_RMA`                   |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
-| `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
-| `FI_ATOMIC`                |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
-| `FI_NAMED_RX_CTX`          | :x: | :x: | :x: | :x:   |   ✓     | :x: |  :x:  |   :x:  |
-| `FI_DIRECTED_RECV`         |  ✓  | :x: | :x: |  ✓   |   ✓     | :x: |  :x:  |   :x:  |
-| `FI_READ`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
-| `FI_WRITE`                 |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
-| `FI_SEND`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
-| `FI_RECV`                  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
-| `FI_REMOTE_READ`           |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
-| `FI_REMOTE_WRITE`          |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
+| **Primary Capabilities**   | bgq | gni | mxm | psm |  psm2 | sockets | udp |usnic | verbs  |
+| -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
+| `FI_MSG`                   |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |   ✓   |   ✓   |
+| `FI_RMA`                   |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
+| `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
+| `FI_ATOMIC`                |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
+| `FI_NAMED_RX_CTX`          |  ✓  | :x: | :x: | :x: | :x:   |   ✓     | :x: |  :x:  |   :x:  |
+| `FI_DIRECTED_RECV`         |  ✓  |  ✓  | :x: | :x: |  ✓   |   ✓     | :x: |  :x:  |   :x:  |
+| `FI_READ`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
+| `FI_WRITE`                 |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
+| `FI_SEND`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
+| `FI_RECV`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
+| `FI_REMOTE_READ`           |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
+| `FI_REMOTE_WRITE`          |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓    |
 
-| **Secondary Capabilities** | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
-| -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
-| `FI_MULTI_RECV`            |  ✓  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
-| `FI_SOURCE`                |  ✓  | :x: | :x: |  ✓    |   ✓    | ✓  |   ✓   |  :x:  |
-| `FI_RMA_EVENT`             |  *  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
-| `FI_TRIGGER`               |  ✓  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
-| `FI_FENCE`                 |  ✓  | :x: | :x: |  :x:  |   ✓    | :x: |  :x:  |  :x:   |
+| **Secondary Capabilities** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
+| -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
+| `FI_MULTI_RECV`            |  ✓  |  ✓  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
+| `FI_SOURCE`                |  ✓  |  ✓  | :x: | :x: |  ✓    |   ✓    | ✓  |   ✓   |  :x:  |
+| `FI_RMA_EVENT`             | :x: |  *  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
+| `FI_TRIGGER`               | :x: |  ✓  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
+| `FI_FENCE`                 |  ✓  |  ✓  | :x: | :x: |  :x:  |   ✓    | :x: |  :x:  |  :x:   |
 
 | **Modes**                  | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
