@@ -57,7 +57,7 @@ O = optional mode bit
 | `FI_LOCAL_MR`              |     |     |     |     |       |         |     |   R   |   R    |
 | `FI_MSG_PREFIX`            |     |     |     |     |       |         |     |   R   |        |
 | `FI_ASYNC_IOV`             |  R  |     |     |     |       |         |     |       |        |
-| `FI_RX_CQ_DATA`            |     |     |     |     |       |         |     |       |   R    |
+| `FI_RX_CQ_DATA`            |  O  |     |     |     |       |         |     |       |   R    |
 
 | **Memory Registration Modes** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
