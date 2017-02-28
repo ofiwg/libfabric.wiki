@@ -51,22 +51,22 @@ O = optional mode bit
 | `FI_TRIGGER`               |  ✓  | :x: |  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:   |
 | `FI_FENCE`                 |  ✓  | :x: | :x: |  :x:  |   ✓    | :x: |  :x:  |  :x:   |
 
-| **Modes**                  | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  | bgq |
-| -------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|----:|
-| `FI_CONTEXT`               |     |  R  |  R  |   R   |         |     |       |   O    |  O  |
-| `FI_LOCAL_MR`              |     |     |     |       |         |     |   R   |   R    |  R  |
-| `FI_MSG_PREFIX`            |     |     |     |       |         |     |   R   |        |
-| `FI_ASYNC_IOV`             |     |     |     |       |         |     |       |        |
-| `FI_RX_CQ_DATA`            |     |     |     |       |         |     |       |   R    |
+| **Modes**                  | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
+| -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
+| `FI_CONTEXT`               |  R  |     |  R  |  R  |   R   |         |     |       |   O    |
+| `FI_LOCAL_MR`              |     |     |     |     |       |         |     |   R   |   R    |
+| `FI_MSG_PREFIX`            |     |     |     |     |       |         |     |   R   |        |
+| `FI_ASYNC_IOV`             |  R  |     |     |     |       |         |     |       |        |
+| `FI_RX_CQ_DATA`            |     |     |     |     |       |         |     |       |   R    |
 
-| **Memory Registration Modes** | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  | bgq |
-| ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|----:|
+| **Memory Registration Modes** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
+| ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
 | `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  |  ✓   |    ✓    | :x: |   ✓  |   ✓    |  ✓  |
 | `FI_MR_SCALABLE`              | :x: | :x: |  ✓  |   ✓  |    ✓    |  ✓  |  :x:  |  :x:   |  ✓  |
 
-| **Additional Features**       | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  | bgq |
-| ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|----:|
-| FABRIC_DIRECT                 |  ✓  | :x: | :x: |  :x:  |   ✓     | :x: |  :x: |  :x:   |  ✓  |
-| FI_RM_ENABLED                 |  ✓  |  ✓  |  ✓ |   ✓   |    ✓    | ✓  |  :x:  |  \*    | :x: |
-| Scalable endpoints            |  ✓ | :x: | :x: |  :x:  |    ✓    | :x: |  :x:  |  :x:   |  ✓  |
-| Counters                      |  ✓  | :x: |   ✓ |   ✓   |    ✓    | :x: |  :x:   |  \*    |  ✓  |
+| **Additional Features**       | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
+| ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
+| FABRIC_DIRECT                 |  ✓  |  ✓  | :x: | :x: |  :x:  |   ✓     | :x: |  :x: |  :x:   |
+| FI_RM_ENABLED                 | :x: |  ✓  |  ✓  |  ✓ |   ✓   |    ✓    | ✓  |  :x:  |  \*    |
+| Scalable endpoints            |  ✓  |  ✓ | :x: | :x: |  :x:  |    ✓    | :x: |  :x:  |  :x:   |
+| Counters                      |  ✓  |  ✓  | :x: |   ✓ |   ✓   |    ✓    | :x: |  :x:   |  \*    |
