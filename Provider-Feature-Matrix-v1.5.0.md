@@ -62,7 +62,7 @@ O = optional mode bit
 | **Memory Registration Modes** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
 | `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  |  ✓   |    ✓    | :x: |   ✓  |   ✓    |  ✓  |
-| `FI_MR_SCALABLE`              | :x: | :x: |  ✓  |   ✓  |    ✓    |  ✓  |  :x:  |  :x:   |  ✓  |
+| `FI_MR_SCALABLE`              |  ✓  | :x: |  ✓  |   ✓  |    ✓    |  ✓  |  :x:  |  :x:   |  ✓  |
 
 | **Additional Features**       | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
