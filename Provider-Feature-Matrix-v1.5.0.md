@@ -59,10 +59,10 @@ O = optional mode bit
 | `FI_ASYNC_IOV`             |     |     |     |       |         |     |       |        |
 | `FI_RX_CQ_DATA`            |     |     |     |       |         |     |       |   R    |
 
-| **Memory Registration Modes** | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
-| ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
-| `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  |  ✓   |    ✓    | :x: |   ✓  |   ✓    |
-| `FI_MR_SCALABLE`              | :x: | :x: |  ✓  |   ✓  |    ✓    |  ✓  |  :x:  |  :x:   |
+| **Memory Registration Modes** | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  | bgq |
+| ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|----:|
+| `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  |  ✓   |    ✓    | :x: |   ✓  |   ✓    |  ✓  |
+| `FI_MR_SCALABLE`              | :x: | :x: |  ✓  |   ✓  |    ✓    |  ✓  |  :x:  |  :x:   |  ✓  |
 
 | **Additional Features**       | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | ----------------------------- |:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
