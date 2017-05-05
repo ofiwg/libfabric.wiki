@@ -64,8 +64,8 @@ Make sure that each of the following items are done before publishing a new tarb
 
 * `git tag -a vX.Y.Z` on the libfabric master branch
 * `git tag -a vX.Y.Z` on the fabtests master branch
-* `git push --tags --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct.
-* `git push --tags --dry-run` to fabtests.  Remove `--dry-run` when you're convinced it is correct.
+* `git push <upstream> vX.Y.Z --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct.
+* `git push <upstream> vX.Y.Z --dry-run` to fabtests.  Remove `--dry-run` when you're convinced it is correct.
 * Make a libfabric release corresponding to the git tag on https://github.com/ofiwg/libfabric/releases
 * Make a fabtests release corresponding to the git tag on https://github.com/ofiwg/fabtests/releases
 * Update Homebrew formula in [homebrew-core](https://github.com/Homebrew/homebrew-core). Make sure to follow the [CONTRIBUTING.md](https://github.com/Homebrew/homebrew-core/blob/master/.github/CONTRIBUTING.md) guide.
