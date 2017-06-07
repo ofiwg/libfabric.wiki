@@ -42,7 +42,7 @@ O = optional mode bit
 | `FI_RECV`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
 | `FI_REMOTE_READ`           |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
 | `FI_REMOTE_WRITE`          |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
-| `FI_MULTICAST`             |  ?  | :x:  | :x: | :x: |  :x: |   :x:    | ;x: |  :x:  |  :x:  |
+| `FI_MULTICAST`             |  ?  | :x:  | :x: | :x: |  :x: |   :x:    | :x: |  :x:  |  :x:  |
 
 | **Secondary Capabilities** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
