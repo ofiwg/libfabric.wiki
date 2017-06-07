@@ -34,7 +34,7 @@ O = optional mode bit
 | `FI_RMA`                   |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
 | `FI_TAGGED`                |  ✓  |  ✓  |  ✓  |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
 | `FI_ATOMIC`                |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   \*   |
-| `FI_NAMED_RX_CTX`          |  ✓  |  ✓  | :x: | :x: | :x:   |   ✓     | :x: |  :x:  |  :x:  |
+| `FI_NAMED_RX_CTX`          |  ✓  |  ✓  | :x: | :x: |  ✓   |   ✓     | :x: |  :x:  |  :x:  |
 | `FI_DIRECTED_RECV`         |  ✓  |  ✓  | :x: | :x: |  ✓   |   ✓     | :x: |  :x:  |   :x:  |
 | `FI_READ`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
 | `FI_WRITE`                 |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
@@ -62,8 +62,8 @@ O = optional mode bit
 | `FI_MSG_PREFIX`            |     |     |     |     |       |         |     |   R   |        |
 | `FI_ASYNC_IOV`             |  R  |     |     |     |       |         |     |       |        |
 | `FI_RX_CQ_DATA`            |  O  |     |     |     |       |         |     |       |   R    |
-| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |  ?  |  ?  |   ?   |         |  ?  |   ?   |   ?    |
-| `FI_RESTRICTED_COMP`       |  ?  |     |  ?  |  ?  |   ?   |         |  ?  |   ?   |   ?    |
+| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |  ?  |     |       |         |  ?  |   ?   |   ?    |
+| `FI_RESTRICTED_COMP`       |  ?  |     |  ?  |     |       |         |  ?  |   ?   |   ?    |
 
 
 | **Memory Registration Modes** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
@@ -75,5 +75,5 @@ O = optional mode bit
 | ----------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
 | FABRIC_DIRECT                 |  ✓  |  ✓  | :x: | :x: |  :x:  |   ✓    | :x: |  :x: |   :x:   |
 | FI_RM_ENABLED                 | :x: |  ✓  |  ✓  |  ✓ |   ✓   |    ✓   |  ✓  |  :x: |   \*    |
-| Scalable endpoints            |  ✓  |  ✓  | :x: | :x: |  :x:  |    ✓   | :x: |  :x: |   :x:   |
+| Scalable endpoints            |  ✓  |  ✓  | :x: | :x: |   ✓   |    ✓   | :x: |  :x: |   :x:   |
 | Counters                      |  ✓  |  ✓  | :x: |   ✓ |   ✓  |    ✓   | :x: |  :x:  |  \*    |
