@@ -42,7 +42,7 @@ O = optional mode bit
 | `FI_RECV`                  |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | ✓  |  \*   |   ✓    |
 | `FI_REMOTE_READ`           |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
 | `FI_REMOTE_WRITE`          |  ✓  |  ✓  | :x: |  ✓  |  ✓   |   ✓     | :x: |  :x:  |   ✓   |
-| `FI_MULTICAST`             |  ?  | :x:  | :x: | :x: |  :x: |   :x:    | :x: |  :x:  |  :x:  |
+| `FI_MULTICAST`             |  ?  | :x:  | :x: | :x: |  :x: |   :x:    | \* |  :x:  |  :x:  |
 
 | **Secondary Capabilities** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:---:|:-----:|:-------:|:---:|:-----:|:------:|
@@ -62,8 +62,8 @@ O = optional mode bit
 | `FI_MSG_PREFIX`            |     |     |     |     |       |         |     |   R   |        |
 | `FI_ASYNC_IOV`             |  R  |     |     |     |       |         |     |       |        |
 | `FI_RX_CQ_DATA`            |  O  |     |     |     |       |         |     |       |   R    |
-| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |  ?  |     |       |         |  ?  |   ?   |   ?    |
-| `FI_RESTRICTED_COMP`       |  ?  |     |  ?  |     |       |         |  ?  |   ?   |   ?    |
+| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |  ?  |     |       |         |     |   ?   |   ?    |
+| `FI_RESTRICTED_COMP`       |  ?  |     |  ?  |     |       |         |     |   ?   |   ?    |
 
 
 | **Memory Registration Modes** | bgq | gni | mxm | psm |  psm2 | sockets | udp | usnic | verbs  |
