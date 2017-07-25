@@ -52,7 +52,7 @@ O = optional mode bit
 | `FI_TRIGGER`               | :x: |  ✓  |  ?  |:x:|  ✓  |  ✓    |   ✓    | :x: |  :x:  |  :x:  |
 | `FI_FENCE`                 |  ✓  |  ✓  |  ?  |:x:| :x: |  :x:  |   ✓    | :x: |  :x:  |  :x:  |
 | `FI_LOCAL_COMM`            |  ?  | :x: |  ✓  |:x:|  ✓  |   ✓   |   ✓    |  ✓  |  :x:  |  ✓    |
-| `FI_REMOTE_COMM`           |  ?  |  ✓  |  ✓  |:x:|  ✓  |   ✓   |   ✓    |  ✓ |   ✓   |  ✓    |
+| `FI_REMOTE_COMM`           |  ?  |  ✓  |  ✓  | ✓ |  ✓  |   ✓   |   ✓    |  ✓ |   ✓   |  ✓    |
 
 
 | **Modes**                  | bgq | gni | mlx | nd | psm |  psm2 | sockets | udp | usnic | verbs  |
