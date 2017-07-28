@@ -48,7 +48,7 @@ C = same as that of Core provider.
 
 | **Secondary Capabilities** | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
-| `FI_MULTI_RECV`            |  ✓  |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
+| `FI_MULTI_RECV`            |  ✓  |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  \*   |
 | `FI_SOURCE`                |  ✓  |  ✓  | :x: |    | :x: |  ✓   |  ✓  |   ✓     | ✓   |   ✓   |  :x:  |
 | `FI_RMA_EVENT`             | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
 | `FI_TRIGGER`               | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
@@ -63,8 +63,8 @@ C = same as that of Core provider.
 | `FI_MSG_PREFIX`            |     |     |     |    |     |      |     |         |     |   R   |       |
 | `FI_ASYNC_IOV`             |  R  |     |     |    |     |      |     |         |     |       |       |
 | `FI_RX_CQ_DATA`            |  O  |     |     |    |     |      |     |         |     |       |   R   |
-| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |     |    |     |      |     |         |     |   ?   |   ?   |
-| `FI_RESTRICTED_COMP`       |  ?  |     |     |    |     |      |     |         |     |   ?   |   ?   |
+| `FI_NOTIFY_FLAGS_ONLY`     |  ?  |     |     |    |     |      |     |         |     |   ?   |       |
+| `FI_RESTRICTED_COMP`       |  ?  |     |     |    |     |      |     |         |     |   ?   |       |
 
 | **Memory Registration Modes** | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | ----------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
