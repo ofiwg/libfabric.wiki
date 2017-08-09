@@ -54,7 +54,7 @@ C = same as that of Core provider.
 | `FI_RMA_EVENT`             | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
 | `FI_TRIGGER`               | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
 | `FI_FENCE`                 |  ✓  |  ✓  |  ✓  |:x: | :x: |  :x: | :x: |   ✓     | :x: |  :x:  |  :x:  |
-| `FI_LOCAL_COMM`            |  ?  | :x: |  ✓  |:x: |  ✓  |   ✓  |  C  |   ✓     |  ✓  |  :x:  |  ✓    |
+| `FI_LOCAL_COMM`            |  ?  |  ✓  |  ✓  |:x: |  ✓  |   ✓  |  C  |   ✓     |  ✓  |  :x:  |  ✓    |
 | `FI_REMOTE_COMM`           |  ?  |  ✓  |  ✓  | ✓  |  ✓  |   ✓  |  C  |   ✓     |  ✓  |   ✓   |  ✓    |
 
 | **Modes**                  | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
