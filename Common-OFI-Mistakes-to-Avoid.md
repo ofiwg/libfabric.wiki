@@ -12,4 +12,5 @@ This document is meant to document or highlight commonly misunderstood aspects o
     * From fi_endpoint(3)'s documentation on fi_ep_bind() (as of 13 Sept 2017):
         >  An endpoint must be bound with CQs capable of reporting completions for any asynchronous operation initiated on the endpoint. This is true even for endpoints which are configured to suppress successful completions, in order that operations that complete in error may be reported to the user. For passive endpoints, this requires binding the endpoint with an EQ that supports the communication management (CM) domain.
 
-
+### FI_CONTEXT
+* When the FI_CONTEXT (or FI_CONTEXT2) mode bit is specified, the application must pass in a valid 'struct fi_context' (or struct fi_context2) when initiating an operation, such as send/recv/rma write. The memory pointed to by the structure needs to remain valid during the _entire_ duration of the operation, until a valid completion is received by the application by reading the completion queue. Additionally, no other operation may reuse the struct fi_context during the time the original operation is outstanding. If the application erroneously reuses the struct fi_context, or erroneously reuses the context, an undefined error might occur. In some cases the error might appear as stack corruption which can be hard to debug!
