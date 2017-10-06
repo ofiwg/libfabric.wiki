@@ -58,6 +58,7 @@ C = same as that of Core provider.
 | **Modes**                  | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
 | `FI_CONTEXT`               |  R  |     |  R  | R  |  R  |  R   |     |         |     |       |   O   |
+| `FI_CONTEXT2`              |  ?  |     |     |    |     |      |     |         |     |       |       |
 | `FI_LOCAL_MR`              |     |     |     | R  |     |      |     |         |     |   R   |   R   |
 | `FI_MSG_PREFIX`            |     |     |     |    |     |      |     |         |     |   R   |       |
 | `FI_ASYNC_IOV`             |  R  |     |     |    |     |      |     |         |     |       |       |
