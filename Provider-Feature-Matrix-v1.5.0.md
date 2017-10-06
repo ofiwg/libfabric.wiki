@@ -1,5 +1,3 @@
-***NOTE:*** Libfabric v1.5.0 is not yet released.  This wiki page exists so that we can fill in the relevant details for each provider before the v1.5.0 release occurs.
-
 The tables below indicate which features are supported by which in-tree libfabric providers.  Please update the tables as appropriate if you see a box that hasn't been assessed or an incorrect mark in one of the boxes.
 
 
