@@ -69,7 +69,7 @@ C = same as that of Core provider.
 | **Memory Registration Modes** | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | ----------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
 | `FI_MR_BASIC`                 |  ✓  |  ✓  |  ✓  | ✓  |  ✓  |  ✓   |  ✓  |    ✓    | :x: |   ✓   |   ✓   |
-| `FI_MR_SCALABLE`              |  ✓  | :x: | :x: |:x: |  ✓  |  ✓   |  C  |    ✓    |  ✓  |  :x:  |  :x:  |
+| `FI_MR_SCALABLE`              |  ✓  |  ✓  | :x: |:x: |  ✓  |  ✓   |  C  |    ✓    |  ✓  |  :x:  |  :x:  |
 
 | **Additional Features**       | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | ----------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
