@@ -24,7 +24,7 @@ C = same as that of Core provider.
 
 | **Endpoint Types**         | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs  |
 | -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:------:|
-| `FI_EP_DGRAM`              | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     |  ✓  |   ✓   |  :x:   |
+| `FI_EP_DGRAM`              | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     |  ✓  |   ✓   |  \*   |
 | `FI_EP_MSG`                | :x: |  ✓  | :x: | ✓  | :x: | :x:  | :x: |   ✓     | :x: |  \*   |   ✓    |
 | `FI_EP_RDM`                |  ✓  |  ✓  |  \* |:x: |  ✓  |  ✓   |  ✓  |   ✓     | :x: |  \*   |   \*   |
 
@@ -46,7 +46,7 @@ C = same as that of Core provider.
 
 | **Secondary Capabilities** | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
-| `FI_MULTI_RECV`            |  ✓  |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  \*   |
+| `FI_MULTI_RECV`            |  ✓  |  ✓  | :x: |:x: |  ✓  |  ✓   | ✓ |   ✓     | :x: |  :x:  |  \*   |
 | `FI_SOURCE`                |  ✓  |  ✓  | :x: |    | :x: |  ✓   |  ✓  |   ✓     | ✓   |   ✓   |  :x:  |
 | `FI_SOURCE_ERR`            |  ?  |  ✓  | ?   |    | ?   |   ?  |  ?  |   :x:    | ?   |   ?   |  ?    |
 | `FI_RMA_EVENT`             | :x: |  ✓  | :x: |:x: |  ✓  |  ✓   | :x: |   ✓     | :x: |  :x:  |  :x:  |
@@ -57,9 +57,9 @@ C = same as that of Core provider.
 
 | **Modes**                  | bgq | gni | mlx | nd | psm | psm2 | rxm | sockets | udp | usnic | verbs |
 | -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:-------:|:---:|:-----:|:-----:|
-| `FI_CONTEXT`               |  R  |     |  R  | R  |  R  |  R   |     |         |     |       |   O   |
+| `FI_CONTEXT`               |  R  |     |  R  | R  |  R  |  R   |  O  |         |     |       |   O   |
 | `FI_CONTEXT2`              |  ?  |     |     |    |     |      |     |         |     |       |       |
-| `FI_LOCAL_MR`              |     |     |     | R  |     |      |     |         |     |   R   |   R   |
+| `FI_LOCAL_MR`              |     |     |     | R  |     |      |  O  |         |     |   R   |   R   |
 | `FI_MSG_PREFIX`            |     |     |     |    |     |      |     |         |     |   R   |       |
 | `FI_ASYNC_IOV`             |  R  |     |     |    |     |      |     |         |     |       |       |
 | `FI_RX_CQ_DATA`            |  O  |     |     |    |     |      |     |         |     |       |   R   |
@@ -76,7 +76,7 @@ C = same as that of Core provider.
 | FABRIC_DIRECT                 |  ✓  |  ✓  | :x: |:x: | :x: | :x:  | :x: |    ✓    | :x: |  :x:  |  :x:  |
 | FI_RM_ENABLED                 | :x: |  ✓  | :x: |    |  ✓  |  ✓   |  ✓  |    ✓    |  ✓  |  :x:  |  \*   |
 | Scalable endpoints            |  ✓  |  ✓  | :x: |:x: | :x: |  ✓   | :x: |    ✓    | :x: |  :x:  |  :x:  |
-| Counters                      |  ✓  |  ✓  | :x: | ✓  |  ✓  |  ✓   | :x: |    ✓    | :x: |  :x:  |  \*   |
+| Counters                      |  ✓  |  ✓  | :x: | ✓  |  ✓  |  ✓   | ✓ |    ✓    | :x: |  :x:  |  \*   |
 
 ***
 Note: The mxm provider was deprecated and removed from libfabric.  It has been replaced with the mlx provider.
