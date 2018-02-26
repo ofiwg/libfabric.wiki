@@ -2,6 +2,8 @@
 
 Tables are provided to show what level of conformance each provider supported at each official release:
 
+* [Libfabric master](Provider-Feature-Matrix-master)
+
 Latest release:
 
 * [Libfabric v1.5.0](Provider-Feature-Matrix-v1.5.0)
