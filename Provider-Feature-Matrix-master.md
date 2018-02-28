@@ -74,7 +74,7 @@ C = same as that of Core provider.
 | **Additional Features**       | bgq | gni | mlx | nd | psm | psm2 | rxm | shm | sockets | udp | usnic | verbs |
 | ----------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:---:|:-------:|:---:|:-----:|:-----:|
 | FABRIC_DIRECT                 |  ✓  |  ✓  | :x: |:x: | :x: | :x:  | :x: | :x: |   ✓    | :x: |  :x:  |  :x:  |
-| FI_RM_ENABLED                 | :x: |  ✓  | :x: |    |  ✓  |  ✓   |  ✓ | :x: |    ✓    |  ✓ |  :x:  |  \*   |
+| FI_RM_ENABLED                 | :x: |  ✓  | :x: |    |  ✓  |  ✓   |  ✓ |  ✓  |    ✓    |  ✓ |  :x:  |  \*   |
 | Scalable endpoints            |  ✓  |  ✓  | :x: |:x: | :x: |  ✓   | :x: | :x: |    ✓   | :x: |  :x:  |  :x:  |
 | Counters                      |  ✓  |  ✓  | :x: | ✓  |  ✓  |  ✓  | ✓   | :x: |    ✓   | :x: |  :x:  |  \*   |
 
