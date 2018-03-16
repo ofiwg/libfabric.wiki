@@ -6,6 +6,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
   - [ ] For new minor releases, make stable v1.Y.x branch
   - [ ] Cherry-pick relevant commits from master
   - [ ] Update the libfabric version number in `configure.ac` to the final release version
+  - [ ] Update the version number in include/windows/config.h
   - Update the version numbers in `include/rdma/fabric.h`
     - [ ] FI_VERSION_MAJOR should match first number in configure.ac
     - [ ] FI_VERSION_MINOR should match second number in configure.ac
