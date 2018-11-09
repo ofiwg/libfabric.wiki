@@ -22,8 +22,8 @@ C = same as that of Core provider.
 
 ***
 
-| **Endpoint Types**         | bgq | gni | mlx | nd | psm | psm2 | rxd | rxm | shm  |  sockets |tcp| udp | usnic | verbs  |
-| -------------------------- |:---:|:---:|:---:|:--:|:---:|:----:|:---:|:---:|:----:|:--------:|:-:|:---:|:-----:|:------:|
+| **Endpoint Types**         |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
+| -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
 | `FI_EP_DGRAM`              | :x: |  ✓  | :x: |:x: |  ✓ |  ✓   |     | :x: |  :x: |     ✓    |   |  ✓  |   ✓   |   \*   |
 | `FI_EP_MSG`                | :x: |  ✓  | :x: | ✓ | :x: | :x:   |    | :x: |  :x: |     ✓    | ✓ | :x: |  \*   |   ✓    |
 | `FI_EP_RDM`                |  ✓  |  ✓  |  \* |:x:|  ✓  |  ✓   |     |  ✓ |   ✓  |     ✓    |   | :x: |  \*   |   \*   |
