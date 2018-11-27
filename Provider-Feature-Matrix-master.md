@@ -24,37 +24,37 @@ C = same as that of Core provider.
 
 | **Endpoint Types**         |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
-| `FI_EP_DGRAM`              |:x:|✓  |:x:|:x:|✓ |✓   |   |:x:|:x:|✓      |  | ✓ | ✓   |\*   |
-| `FI_EP_MSG`                |:x:|✓  |:x:|✓ |:x:|:x: |   |:x:|:x:|✓      |✓ |:x:| \*   |✓   |
+| `FI_EP_DGRAM`              |:x:|✓  |:x:|:x:|✓ |✓   |:x:|:x:|:x:|✓      |  | ✓ | ✓   |\*   |
+| `FI_EP_MSG`                |:x:|✓  |:x:|✓ |:x:|:x: |:x:|:x:|:x:|✓      |✓ |:x:| \*   |✓   |
 | `FI_EP_RDM`                |✓  |✓ | \*|:x:|✓  |✓  |✓  |✓  |✓  |✓     |   |:x:| \*  |\*   |
 
 | **Primary Capabilities**   |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
-| `FI_ATOMIC`                | ✓ |✓ |:x:|:x:| ✓ | ✓ |    |:x:|✓ |   ✓   |   |:x:| :x: | \*  |
-| `FI_DIRECTED_RECV`         | ✓ |✓ |:x:|:x:|:x:| ✓  |   |✓ |:x:|   ✓   |   |:x:| :x: | :x: |
-| `FI_MSG`                   | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   |✓  | ✓|   ✓   |   | ✓ |  ✓ |   ✓ |
-| `FI_MULTICAST`             | ? |:x:|:x:|:x:|:x:|:x: |   |:x:|:x:|  :x:  |   | \*| :x: | :x: |
-| `FI_NAMED_RX_CTX`          | ✓ |✓ |:x:|:x:|:x:| ✓  |   |:x:|:x:|   ✓   |  |:x:| :x: | :x: |
-| `FI_READ`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
-| `FI_RECV`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   | ✓ | \*  |  ✓  |
-| `FI_REMOTE_READ`           | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
-| `FI_REMOTE_WRITE`          | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
-| `FI_RMA`                   | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  \* |
-| `FI_SEND`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   | ✓ | \*  |  ✓  |
-| `FI_TAGGED`                | ✓ |✓ | ✓ |:x:| ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  \* |
-| `FI_WRITE`                 | ✓ |✓ |:x:| ✓ | ✓ | ✓ |   | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
+| `FI_ATOMIC`                | ✓ |✓ |:x:|:x:| ✓ | ✓ | ✓ |:x:|✓ |   ✓   |   |:x:| :x: | \*  |
+| `FI_DIRECTED_RECV`         | ✓ |✓ |:x:|:x:|:x:| ✓  | ✓ |✓ |:x:|   ✓   |   |:x:| :x: | :x: |
+| `FI_MSG`                   | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ |✓  | ✓|   ✓   |   | ✓ |  ✓ |   ✓ |
+| `FI_MULTICAST`             | ? |:x:|:x:|:x:|:x:|:x: |:x:|:x:|:x:|  :x:  |   | \*| :x: | :x: |
+| `FI_NAMED_RX_CTX`          | ✓ |✓ |:x:|:x:|:x:| ✓  |:x:|:x:|:x:|   ✓   |  |:x:| :x: | :x: |
+| `FI_READ`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
+| `FI_RECV`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   | ✓ | \*  |  ✓  |
+| `FI_REMOTE_READ`           | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
+| `FI_REMOTE_WRITE`          | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
+| `FI_RMA`                   | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  \* |
+| `FI_SEND`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   | ✓ | \*  |  ✓  |
+| `FI_TAGGED`                | ✓ |✓ | ✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  \* |
+| `FI_WRITE`                 | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
 | `FI_VARIABLE_MSG`          |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
 
 | **Secondary Capabilities** |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
-| `FI_FENCE`                 | ✓ | ✓| ✓ |:x:|:x:|:x: |   |:x:|:x:|  ✓    |   |:x:|:x: | :x: |
-| `FI_LOCAL_COMM`            | ? | ✓ | ✓|:x:| ✓ | ✓  |   | C |✓ |  ✓    |   |✓  |:x: | ✓   |
-| `FI_MULTI_RECV`            | ✓ | ✓|:x:|:x:| ✓ | ✓  |   |✓ | ✓|   ✓    |   |:x:|:x: | \*  |
-| `FI_REMOTE_COMM`           | ? | ✓ |✓ | ✓ | ✓ | ✓ |   | C |:x:|  ✓    |   |✓  |✓   | ✓  |
-| `FI_RMA_EVENT`             |:x:| ✓ |:x:|:x:| ✓| ✓  |   |:x:|:x:|   ✓   |   |:x:|:x: | :x: |
+| `FI_FENCE`                 | ✓ | ✓| ✓ |:x:|:x:|:x: |:x:|:x:|:x:|  ✓    |   |:x:|:x: | :x: |
+| `FI_LOCAL_COMM`            | ? | ✓ | ✓|:x:| ✓ | ✓  | C | C |✓ |  ✓    |   |✓  |:x: | ✓   |
+| `FI_MULTI_RECV`            | ✓ | ✓|:x:|:x:| ✓ | ✓  | ✓ |✓ | ✓|   ✓    |   |:x:|:x: | \*  |
+| `FI_REMOTE_COMM`           | ? | ✓ |✓ | ✓ | ✓ | ✓ | ✓ | C |:x:|  ✓    |   |✓  |✓   | ✓  |
+| `FI_RMA_EVENT`             |:x:| ✓ |:x:|:x:| ✓| ✓  | ✓ |:x:|:x:|   ✓   |   |:x:|:x: | :x: |
 | `FI_RMA_PMEM`              |   |   |   |   |   |    |   |   |   |   ✓   |   |   |    |     |
 | `FI_SHARED_AV`             |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
-| `FI_SOURCE`                | ✓ | ✓|:x:|   |:x:| ✓  |   | ✓ | ✓|  ✓    |   |✓  |✓   | :x: |
+| `FI_SOURCE`                | ✓ | ✓|:x:|   |:x:| ✓  | ✓ | ✓ | ✓|  ✓    |   |✓  |✓   | :x: |
 | `FI_SOURCE_ERR`            |   | ✓ |   |   |:x:| ✓  |   | ? |:x:| :x:   |   |?  |?   | ?   |
 | `FI_TRIGGER`               |:x | ✓ |:x:|:x:| ✓ | ✓ |   |:x:|:x:|   ✓   |   |:x:|:x: | :x: |
 
@@ -89,7 +89,7 @@ C = same as that of Core provider.
 | FABRIC_DIRECT                 | ✓ | ✓|:x:|:x:|:x:|:x: |   |:x:|:x:|  ✓    |   |:x:| :x: | :x: |
 | FI_RM_ENABLED                 |:x:| ✓ |:x:|  | ✓ | ✓  |   | ✓ |✓ |  ✓    |   | ✓ | :x: | \*  |
 | Scalable endpoints            | ✓ | ✓|:x:|:x:|:x:| ✓  |   |:x:|:x:|  ✓    |   |:x:| :x: | :x: |
-| Counters (local operations)   | ✓ | ✓|:x:| ✓ | ✓ | ✓ |   |✓  |:x:|  ✓    |   |:x:| :x: | \*  |
+| Counters (local operations)   | ✓ | ✓|:x:| ✓ | ✓ | ✓ | ✓ |✓  |:x:|  ✓    |   |:x:| :x: | \*  |
 | Counters (remote operations)  |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
 
 ***
