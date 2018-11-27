@@ -43,7 +43,7 @@ C = same as that of Core provider.
 | `FI_SEND`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   | ✓ | \*  |  ✓  |
 | `FI_TAGGED`                | ✓ |✓ | ✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  \* |
 | `FI_WRITE`                 | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |   |:x:| :x: |  ✓  |
-| `FI_VARIABLE_MSG`          |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| `FI_VARIABLE_MSG`          |   |   |   |   |:x:|:x: |   |   |   |       |   |   |     |     |
 
 | **Secondary Capabilities** |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
@@ -52,8 +52,8 @@ C = same as that of Core provider.
 | `FI_MULTI_RECV`            | ✓ | ✓|:x:|:x:| ✓ | ✓  | ✓ |✓ | ✓|   ✓    |   |:x:|:x: | \*  |
 | `FI_REMOTE_COMM`           | ? | ✓ |✓ | ✓ | ✓ | ✓ | ✓ | C |:x:|  ✓    |   |✓  |✓   | ✓  |
 | `FI_RMA_EVENT`             |:x:| ✓ |:x:|:x:| ✓| ✓  | ✓ |:x:|:x:|   ✓   |   |:x:|:x: | :x: |
-| `FI_RMA_PMEM`              |   |   |   |   |   |    |   |   |   |   ✓   |   |   |    |     |
-| `FI_SHARED_AV`             |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| `FI_RMA_PMEM`              |   |   |   |   |:x:|:x: |   |   |   |   ✓   |   |   |    |     |
+| `FI_SHARED_AV`             |   |   |   |   |:x:| ✓  |   |   |   |       |   |   |     |     |
 | `FI_SOURCE`                | ✓ | ✓|:x:|   |:x:| ✓  | ✓ | ✓ | ✓|  ✓    |   |✓  |✓   | :x: |
 | `FI_SOURCE_ERR`            |   | ✓ |   |   |:x:| ✓  |   | ? |:x:| :x:   |   |?  |?   | ?   |
 | `FI_TRIGGER`               |:x | ✓ |:x:|:x:| ✓ | ✓ |   |:x:|:x:|   ✓   |   |:x:|:x: | :x: |
@@ -90,7 +90,7 @@ C = same as that of Core provider.
 | FI_RM_ENABLED                 |:x:| ✓ |:x:|  | ✓ | ✓  |   | ✓ |✓ |  ✓    |   | ✓ | :x: | \*  |
 | Scalable endpoints            | ✓ | ✓|:x:|:x:|:x:| ✓  |   |:x:|:x:|  ✓    |   |:x:| :x: | :x: |
 | Counters (local operations)   | ✓ | ✓|:x:| ✓ | ✓ | ✓ | ✓ |✓  |:x:|  ✓    |   |:x:| :x: | \*  |
-| Counters (remote operations)  |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| Counters (remote operations)  |   |   |   |   | ✓ | ✓  |   |   |   |       |   |   |     |     |
 
 ***
 Note: The mxm provider was deprecated and removed from libfabric.  It has been replaced with the mlx provider.
