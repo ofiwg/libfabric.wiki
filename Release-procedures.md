@@ -27,10 +27,12 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] mlx provider
       - [ ] PSM provider
       - [ ] PSM2 provider
-      - [ ] rxm provider    
+      - [ ] RxD provider
+      - [ ] RxM provider
       - [ ] Sockets provider
+      - [ ] TCP provider
       - [ ] UDP provider
-      - [ ] usnic provider
+      - [ ] usNIC provider
       - [ ] verbs provider
     - `NEWS.md`
       - [ ] GNI provider
@@ -38,10 +40,12 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] mlx provider
       - [ ] PSM provider
       - [ ] PSM2 provider
-      - [ ] rxm provider    
+      - [ ] RxDprovider
+      - [ ] RxM provider 
       - [ ] Sockets provider
+      - [ ] TCP provider
       - [ ] UDP provider
-      - [ ] usnic provider
+      - [ ] usNIC provider
       - [ ] verbs provider
     - Man pages
       - [ ] `man/fi_gni.7.md`
@@ -49,8 +53,10 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] `man/fi_mlx.7.md`
       - [ ] `man/fi_psm.7.md`
       - [ ] `man/fi_psm2.7.md`
+      - [ ] `man/fi_rxd.7.md`
       - [ ] `man/fi_rxm.7.md`
       - [ ] `man/fi_sockets.7.md`
+      - [ ] `man/fi_tcp.7.md`
       - [ ] `man/fi_udp.7.md`
       - [ ] `man/fi_usnic.7.md`
       - [ ] `man/fi_verbs.7.md`
