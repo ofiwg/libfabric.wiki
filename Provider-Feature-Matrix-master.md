@@ -10,6 +10,8 @@ The tables below indicate which features are supported by which in-tree libfabri
 
 :x: = not supported
 
+U = supported through utility provider(s)
+
 R = required mode bit
 
 O = optional mode bit
@@ -24,9 +26,9 @@ C = same as that of Core provider.
 
 | **Endpoint Types**         |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
-| `FI_EP_DGRAM`              |:x:|✓  |:x:|:x:|✓ |✓   |:x:|:x:|:x:|✓      |  | ✓ | ✓   |\*   |
-| `FI_EP_MSG`                |:x:|✓  |:x:|✓ |:x:|:x: |:x:|:x:|:x:|✓      |✓ |:x:| \*   |✓   |
-| `FI_EP_RDM`                |✓  |✓ | \*|:x:|✓  |✓  |✓  |✓  |✓  |✓     |   |:x:| \*  |:x:  |
+| `FI_EP_DGRAM`              |:x:|✓  |:x:|:x:|✓ |✓   |:x:|:x:|:x:|✓      |  | ✓ | ✓   | \*  |
+| `FI_EP_MSG`                |:x:|✓  |:x:|✓ |:x:|:x: |:x:|:x:|:x:|✓      |✓ |:x:| \*   | ✓  |
+| `FI_EP_RDM`                |✓  |✓ | \*| U |✓  |✓  |✓  |✓  |✓  |✓     | U | U | \*  |  U  |
 
 | **Primary Capabilities**   |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
@@ -43,18 +45,18 @@ C = same as that of Core provider.
 | `FI_SEND`                  | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   | ✓ | ✓ | \*  |  ✓ |
 | `FI_TAGGED`                | ✓ |✓ | ✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓|   ✓   |:x:|:x:| :x: |  \* |
 | `FI_WRITE`                 | ✓ |✓ |:x:| ✓ | ✓ | ✓ | ✓ | ✓ | ✓|   ✓   | ✓ |:x:| :x: |  ✓ |
-| `FI_VARIABLE_MSG`          |:x:|:x:|:x:|:x:|:x:|:x: |   |   |   |       |:x:|   | :x:  |    |
+| `FI_VARIABLE_MSG`          |:x:|:x:|:x:|:x:|:x:|:x: |:x:|:x:|:x:|  :x:  |:x:|:x:| :x:  |:x: |
 
 | **Secondary Capabilities** |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
 | `FI_FENCE`                 | ✓ | ✓| ✓ |:x:|:x:|:x: |:x:|:x:|:x:|  ✓    |:x:|:x:|:x: | :x: |
 | `FI_LOCAL_COMM`            | ? | ✓ | ✓|:x:| ✓ | ✓  | C | C |✓ |  ✓    | ✓ |✓  |:x: | ✓   |
 | `FI_MULTI_RECV`            | ✓ | ✓|:x:|:x:| ✓ | ✓  | ✓ |✓ | ✓|   ✓    |   |:x:|:x: | \*  |
-| `FI_REMOTE_COMM`           | ? | ✓ |✓ | ✓ | ✓ | ✓ | ✓ | C |:x:|  ✓    | ✓ |✓  |✓   | ✓  |
+| `FI_REMOTE_COMM`           | ? | ✓ |✓ | ✓ | ✓ | ✓ | ✓ | C |:x:|  ✓    | ✓ |✓  |✓  |  ✓  |
 | `FI_RMA_EVENT`             |:x:| ✓ |:x:|:x:| ✓| ✓  | ✓ |:x:|:x:|   ✓   |   |   |:x: | :x: |
-| `FI_RMA_PMEM`              |   |   |   |   |:x:|:x: |   |   |   |   ✓   | ✓ |   |    |     |
-| `FI_SHARED_AV`             |   |   |   |   |:x:| ✓  |   |   |   |       |   |   |     |     |
-| `FI_SOURCE`                | ✓ | ✓|:x:|   |:x:| ✓  | ✓ | ✓ | ✓|  ✓    |   |✓  |✓   | :x: |
+| `FI_RMA_PMEM`              |:x:|:x:|:x:|:x:|:x:|:x: |:x:|:x:|:x:|   ✓   | ✓ |:x:|:x: | :x: |
+| `FI_SHARED_AV`             |   |   |   |   |:x:| ✓  |:x:|:x:|:x:|   ✓   |   |   |    |     |
+| `FI_SOURCE`                | ✓ | ✓|:x:|   |:x:| ✓  | ✓ | ✓ | ✓|  ✓    |   |✓  | ✓  | :x: |
 | `FI_SOURCE_ERR`            |   | ✓ |   |   |:x:| ✓  |   | ? |:x:| :x:   |   |?  |?   | ?   |
 | `FI_TRIGGER`               |:x | ✓ |:x:|:x:| ✓ | ✓ |   |:x:|:x:|   ✓   |:x:|:x:|:x: | :x: |
 
@@ -62,7 +64,7 @@ C = same as that of Core provider.
 | -------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
 | `FI_ASYNC_IOV`             | R |   |   |   |   |    |   |   |   |       |   |   |     |     |
 | `FI_BUFFERED_RECV`         |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
-| `FI_CONTEXT`               | R |   | R |R  | R | R  |   | O |   |       |   |   |     |  O  |
+| `FI_CONTEXT`               | R |   | R |R  | R | R  |   | O |   |       |   |   |     |     |
 | `FI_CONTEXT2`              |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
 | `FI_LOCAL_MR (compat)`     |   |   |   |R  |   |    |   | O |   |       |   |   |  R  |  R  |
 | `FI_MSG_PREFIX`            |   |   |   |   |   |    |   |   |   |       |   |   |  R  |     |
@@ -72,14 +74,14 @@ C = same as that of Core provider.
 
 | **Memory Registration Modes** |bgq|gni|mlx|nd |psm|psm2|rxd|rxm|shm|sockets|tcp|udp|usnic|verbs|
 | ----------------------------- |:-:|:-:|:-:|:-:|:-:|:--:|:-:|:-:|:-:|:-----:|:-:|:-:|:---:|:---:|
-| `FI_MR_ALLOCATED`             |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| `FI_MR_ALLOCATED`             |   |   |   | R |   |    |   | C |   |       |   |   |     |  R  |
 | `FI_MR_ENDPOINT`              |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
-| `FI_MR_LOCAL`                 |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
-| `FI_MR_PROV_KEY`              |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| `FI_MR_LOCAL`                 |   |   |   | R |   |    |   | C |   |       |   |   |     |  R  |
+| `FI_MR_PROV_KEY`              |   |   |   | R |   |    |   | C |   |       |   |   |     |  R  |
 | `FI_MR_MMU_NOTIFY`            |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
 | `FI_MR_RAW`                   |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
 | `FI_MR_RMA_EVENT`             |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
-| `FI_MR_VIRT_ADDR`             |   |   |   |   |   |    |   |   |   |       |   |   |     |     |
+| `FI_MR_VIRT_ADDR`             |   |   |   | R |   |    |   | C |   |       |   |   |     |  R  |
 | `FI_MR_BASIC (compat)`        |✓  |✓ | ✓ | ✓ | ✓| ✓  |   | ✓ |:x:|  ✓   | O |:x:| ✓   |  ✓  |
 | `FI_MR_SCALABLE (compat)`     |✓  |✓ |:x:|:x:| ✓ | ✓  |   | C | ✓ |  ✓   | O | ✓ | :x: |:x:  |
 
