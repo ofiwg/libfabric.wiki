@@ -49,7 +49,7 @@ P = Pass-through mode bit, higher layers must support
 | `FI_RMA_EVENT`             |   |   |
 | `FI_RMA_PMEM`              |   |   |
 | `FI_SHARED_AV`             |   |   |
-| `FI_SOURCE`                | ? |   |
+| `FI_SOURCE`                |   |   |
 | `FI_SOURCE_ERR`            |   |   |
 | `FI_TRIGGER`               |   |   |
 
@@ -57,10 +57,10 @@ P = Pass-through mode bit, higher layers must support
 | -------------------------- |:-:|:-:|
 | `FI_ASYNC_IOV`             |   |   |
 | `FI_BUFFERED_RECV`         |   |   |
-| `FI_CONTEXT`               |   |   |
+| `FI_CONTEXT`               | H |   |
 | `FI_CONTEXT2`              |   |   |
 | `FI_LOCAL_MR (compat)`     |   |   |
-| `FI_MSG_PREFIX`            |   |   |
+| `FI_MSG_PREFIX`            | H |   |
 | `FI_NOTIFY_FLAGS_ONLY`     |   |   |
 | `FI_RESTRICTED_COMP`       |   |   |
 | `FI_RX_CQ_DATA`            |   |   |
@@ -69,22 +69,22 @@ P = Pass-through mode bit, higher layers must support
 | ----------------------------- |:-:|:-:|
 | `FI_MR_ALLOCATED`             |   | P |
 | `FI_MR_ENDPOINT`              |   |   |
-| `FI_MR_LOCAL`                 |   | S |
+| `FI_MR_LOCAL`                 | S | S |
 | `FI_MR_PROV_KEY`              |   | P |
 | `FI_MR_MMU_NOTIFY`            |   |   |
 | `FI_MR_RAW`                   |   |   |
 | `FI_MR_RMA_EVENT`             |   |   |
 | `FI_MR_VIRT_ADDR`             |   | P |
-| `FI_MR_BASIC (compat)`        |   | ✓ |
-| `FI_MR_SCALABLE (compat)`     |   | ✓ |
+| `FI_MR_BASIC (compat)`        | ✓ | ✓ |
+| `FI_MR_SCALABLE (compat)`     | ✓ | ✓ |
 
 
 | **Additional Features**       |rxd|rxm|
 | ----------------------------- |:-:|:-:|
 | FABRIC_DIRECT                 |   |   |
-| FI_RM_ENABLED                 | ? | ? |
+| FI_RM_ENABLED                 |   | ? |
 | Scalable endpoints            |   |   |
-| Counters (local operations)   |   |   |
-| Counters (remote operations)  |   |   |
+| Counters (local operations)   | ✓ |   |
+| Counters (remote operations)  | ✓ |   |
 
 ***
