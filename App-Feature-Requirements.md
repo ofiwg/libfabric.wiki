@@ -75,8 +75,8 @@ P = Pass-through mode bit, higher layers must support
 | `FI_MR_RAW`                   |   |   |
 | `FI_MR_RMA_EVENT`             |   |   |
 | `FI_MR_VIRT_ADDR`             |   | P |
-| `FI_MR_BASIC (compat)`        | ✓ | ✓ |
-| `FI_MR_SCALABLE (compat)`     | ✓ | ✓ |
+| `FI_MR_BASIC (compat)`        |   | ✓ |
+| `FI_MR_SCALABLE (compat)`     |   | ✓ |
 
 
 | **Additional Features**       |rxd|rxm|
@@ -84,7 +84,7 @@ P = Pass-through mode bit, higher layers must support
 | FABRIC_DIRECT                 |   |   |
 | FI_RM_ENABLED                 |   | ? |
 | Scalable endpoints            |   |   |
-| Counters (local operations)   | ✓ |   |
-| Counters (remote operations)  | ✓ |   |
+| Counters (local operations)   |   |   |
+| Counters (remote operations)  |   |   |
 
 ***
