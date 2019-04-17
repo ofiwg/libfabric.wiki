@@ -14,7 +14,7 @@ S = Supported mode bit, passed through if higher layer handles, else hidden
 
 P = Pass-through mode bit, higher layers must support
 
-` ` (no mark) = not applicable or not needed
+` ` (no mark) = not applicable or not needed / in-case of mode bits: cannot pass-through or undefined behavior
 ***
 
 | **Endpoint Types**         |rxd|rxm|
@@ -59,11 +59,11 @@ P = Pass-through mode bit, higher layers must support
 | `FI_BUFFERED_RECV`         |   |   |
 | `FI_CONTEXT`               | H |   |
 | `FI_CONTEXT2`              |   |   |
-| `FI_LOCAL_MR (compat)`     |   |   |
+| `FI_LOCAL_MR (compat)`     |   | S |
 | `FI_MSG_PREFIX`            | H |   |
 | `FI_NOTIFY_FLAGS_ONLY`     |   |   |
 | `FI_RESTRICTED_COMP`       |   |   |
-| `FI_RX_CQ_DATA`            |   |   |
+| `FI_RX_CQ_DATA`            |   | H |
 
 | **Memory Registration Modes** |rxd|rxm|
 | ----------------------------- |:-:|:-:|
@@ -82,9 +82,11 @@ P = Pass-through mode bit, higher layers must support
 | **Additional Features**       |rxd|rxm|
 | ----------------------------- |:-:|:-:|
 | FABRIC_DIRECT                 |   |   |
-| FI_RM_ENABLED                 |   | ? |
+| FI_RM_ENABLED                 |   | ✓<sup>1</sup> |
 | Scalable endpoints            |   |   |
 | Counters (local operations)   |   |   |
 | Counters (remote operations)  |   |   |
 
 ***
+
+<sup>1</sup> rxm requires RM enabled for every resource except CQ from underlying FI_EP_MSG provider.
