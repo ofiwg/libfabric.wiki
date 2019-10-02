@@ -13,7 +13,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
   - [ ] Update providers to support the version in fabric.h
     - Tip: search for .fi_version and FI_VERSION.
   - [ ] Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
-    - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Non-compatible API changes should strongly be avoided.
+    - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes.
     - Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
     - Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
     - Pro tip: run `git log <last_version_tag>..HEAD -- include/rdma`
@@ -24,39 +24,42 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
     - [ ] Update the years in the copyright notices in `COPYING`
     - [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix) (PFM)
       - [ ] Add a link to this version's PFM on the main PFM wiki page
+      - [ ] EFA provider
       - [ ] GNI provider
       - [ ] ND provider
-      - [ ] mlx provider
       - [ ] PSM provider
       - [ ] PSM2 provider
       - [ ] RxD provider
       - [ ] RxM provider
+      - [ ] SHM provider
       - [ ] Sockets provider
       - [ ] TCP provider
       - [ ] UDP provider
       - [ ] usNIC provider
       - [ ] verbs provider
     - `NEWS.md`
+      - [ ] EFA provider
       - [ ] GNI provider
       - [ ] ND provider
-      - [ ] mlx provider
       - [ ] PSM provider
       - [ ] PSM2 provider
-      - [ ] RxDprovider
-      - [ ] RxM provider 
+      - [ ] RxD provider
+      - [ ] RxM provider
+      - [ ] SHM provider
       - [ ] Sockets provider
       - [ ] TCP provider
       - [ ] UDP provider
       - [ ] usNIC provider
       - [ ] verbs provider
     - Man pages
+      - [ ] `man/fi_efa.7.md`
       - [ ] `man/fi_gni.7.md`
       - [ ] `man/fi_nd.7.md`
-      - [ ] `man/fi_mlx.7.md`
       - [ ] `man/fi_psm.7.md`
       - [ ] `man/fi_psm2.7.md`
       - [ ] `man/fi_rxd.7.md`
       - [ ] `man/fi_rxm.7.md`
+      - [ ] `man/fi_shm.7.md`
       - [ ] `man/fi_sockets.7.md`
       - [ ] `man/fi_tcp.7.md`
       - [ ] `man/fi_udp.7.md`
@@ -69,7 +72,6 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
   - Update all documentation files (especially including dates and version numbers):
     - [ ] `README`
     - [ ] `README.md`
-    - [ ] `AUTHORS` (via `git log --pretty=format:'%aN <%aE>' | sort --ignore-case | uniq > AUTHORS`)
     - [ ] Update the years in the copyright notices in `COPYING`
     - [ ] ...any other doc files that may not be included in this list
 - [ ] Update the libfabric release date in `NEWS.md`
@@ -85,13 +87,16 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] Build and install fabtests (from a tarball)
 - [ ] Ensure fabtests `make distcheck` passes
 - Ensure all providers pass all (relevant) tests
+  - [ ] efa
   - [ ] gni
   - [ ] nd
   - [ ] mlx
   - [ ] psm
   - [ ] psm2
   - [ ] rxm
+  - [ ] shm
   - [ ] sockets
+  - [ ] tcp
   - [ ] udp
   - [ ] usnic
   - [ ] verbs
@@ -100,13 +105,16 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - `rm -rf` the installation of the previous version of libfabric
 - Set `LD_LIBRARY_PATH` to point to the installation of the new libfabric
 - Re-run all fabtests and ensure that they still pass
+  - [ ] efa
   - [ ] gni
   - [ ] nd
   - [ ] mlx
   - [ ] psm
   - [ ] psm2
   - [ ] rxm
+  - [ ] shm
   - [ ] sockets
+  - [ ] tcp
   - [ ] udp
   - [ ] usnic
   - [ ] verbs
@@ -141,11 +149,3 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] Update the libfabric version number in `configure.ac` to `<NEXT_VERSION>a1`
 - [ ] Update the fabtests version number in `configure.ac` to `<NEXT_VERSION>a1`
 - [ ] Send an email to the `ofiwg` mailing list announcing the release
-
-## Update infrastructure
-
-- As `ofiwg-bot` on `flatbed.openfabrics.org`
-  - [ ] Make a new directory for tarballs under `/var/www/html/downloads/ofiwg/nightly_tarballs`
-  - [ ] Adjust the `current` sym link in the same directory to point to the new directory
-  - [ ] Make a new directory under `/home/ofiwg-bot/cron/build-logs` for build logs for this series
-  - [ ] Adjust the `current` sym link in the same directory to point to the new directory
