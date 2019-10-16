@@ -11,7 +11,9 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
     - [ ] FI_VERSION_MAJOR should match first number in configure.ac
     - [ ] FI_VERSION_MINOR should match second number in configure.ac
   - [ ] Update providers to support the version in fabric.h
-    - Tip: search for .fi_version and FI_VERSION.
+    - Update ofi.h OFI_VERSION_LATEST
+    - Tip: also search for .fi_version and FI_VERSION.
+    - Unless there are API changes, providers should update directly
   - [ ] Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
     - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes.
     - Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
