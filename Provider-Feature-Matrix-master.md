@@ -95,4 +95,4 @@ C = same as that of Core provider.
 | Counters (remote operations)  |   |   |   |   | ✓ | ✓  |   |   |   |       |:x:|:x:| :x: |     |  |
 
 ***
-Note: The mxm provider was deprecated and removed from libfabric.  It has been replaced with the mlx provider.
+Note: See the v1.8 provider feature matrix for the following providers: bgq, mlx, psm, and sockets.
