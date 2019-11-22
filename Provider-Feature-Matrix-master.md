@@ -33,7 +33,7 @@ C = same as that of Core provider.
 | **Primary Capabilities**   |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|
 | -------------------------- |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|
 | `FI_ATOMIC`                |✓ |:x:| ✓  | ✓ |:x:|✓ |:x:|:x:| \*  |:x:| :x: |
-| `FI_DIRECTED_RECV`         |✓ |:x:| ✓  | ✓ |✓ |:x:|:x:|:x:| :x: | ✓ | :x: |
+| `FI_DIRECTED_RECV`         |✓ |:x:| ✓  | ✓ |✓  |✓ |:x:|:x:| :x: | ✓ | :x: |
 | `FI_MSG`                   |✓ | ✓ | ✓  | ✓ |✓  | ✓| ✓| ✓ |  ✓ | ✓ |   ✓ |
 | `FI_MULTICAST`             |:x:|:x:|:x: |:x:|:x:|:x:|   | \*| :x: |:x:| :x: |
 | `FI_NAMED_RX_CTX`          |✓ |:x:| ✓  |:x:|:x:|:x:|   |:x:| :x: |:x:| :x: |
@@ -55,7 +55,7 @@ C = same as that of Core provider.
 | `FI_LOCAL_COMM`            | ✓ |:x:| ✓ | C | C | ✓ | ✓|✓  | ✓   | ✓ | :x: |
 | `FI_MULTI_RECV`            | ✓ |:x:| ✓ | ✓ |✓ | ✓ |   |:x:| \*  | ✓ | :x: |
 | `FI_REMOTE_COMM`           | ✓ | ✓ | ✓ | ✓ |C |:x:| ✓ |✓  |  ✓ | ✓ | ✓   |
-| `FI_RMA_EVENT`             | ✓ |:x:| ✓ | ✓ |:x:|:x:|   |   | :x: |:x:| :x: |
+| `FI_RMA_EVENT`             | ✓ |:x:| ✓ | ✓ |:x:|✓ |   |   | :x: |:x:| :x: |
 | `FI_RMA_PMEM`              |:x:|:x:|:x: |:x:|:x:|:x:| ✓|:x:| :x:  |:x:| :x: |
 | `FI_SHARED_AV`             |   |   | ✓ |:x:|:x:|:x:|   |   |      |:x:| :x: |
 | `FI_SOURCE`                | ✓ |  | ✓  | ✓ | ✓| ✓ |   |✓  | :x: | ✓ | ✓  |
@@ -84,7 +84,7 @@ C = same as that of Core provider.
 | `FI_MR_MMU_NOTIFY`            |   |   |    |   |   |   |   |   |     |   |     |
 | `FI_MR_RAW`                   |   |   |    |   |   |   |   |   |     |   |     |
 | `FI_MR_RMA_EVENT`             |   |   |    |   |   |   |   |   |     |   |     |
-| `FI_MR_VIRT_ADDR`             |   | R |    |   | C |   |   |   |  R  | R |     |
+| `FI_MR_VIRT_ADDR`             |   | R |    |   | C | O |   |   |  R  | R |     |
 | `FI_MR_BASIC (compat)`        |✓ | ✓ | ✓  |   | ✓ |:x:| O |:x:|  ✓  | ✓ |    |
 | `FI_MR_SCALABLE (compat)`     |✓ |:x:| ✓  |   | C | ✓ | O | ✓ | :x: |:x:| :x: |
 
@@ -94,8 +94,8 @@ C = same as that of Core provider.
 | FABRIC_DIRECT                 | ✓|:x:| ✓  |   |:x:|:x:|:x:|:x:| :x: |:x:| :x: |
 | FI_RM_ENABLED                 | ✓ |  | ✓  |   | ✓ |✓ | ✓ | ✓ | \*  |:x:| :x: |
 | Scalable endpoints            | ✓|:x:| ✓  |   |:x:|:x:|:x:|:x:| :x: |:x:| :x: |
-| Counters (local operations)   | ✓| ✓ | ✓  |✓ |✓  |:x:|:x:|:x:| \*  |\* | :x: |
-| Counters (remote operations)  |   |   | ✓ |   |   |    |:x:|:x:|     |   | :x: |
+| Counters (local operations)   | ✓| ✓ | ✓  |✓ |✓  | ✓ |:x:|:x:| \*  |\* | :x: |
+| Counters (remote operations)  |   |   | ✓ | ✓ |   | ✓ |:x:|:x:|     |   | :x: |
 
 ***
 Note: The following providers are supported and maintained, but feature frozen: bgq, psm, and sockets.  See the v1.8 provider feature matrix for API support details.  Out of tree and closed source providers are not listed.  Please contact those vendors directly.
