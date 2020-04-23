@@ -4,13 +4,12 @@ Tables are provided to show what level of conformance each provider supported at
 
 * [Libfabric master](Provider-Feature-Matrix-master)
 
-Latest release:
-
-* [Libfabric v1.7](Provider-Feature-Matrix-v1.7.0)
-
-Past releases:
-* [Libfabric v1.6](Provider-Feature-Matrix-v1.6.0)
-* [Libfabric v1.5](Provider-Feature-Matrix-v1.5.0)
-* [Libfabric v1.4](Provider-Feature-Matrix-v1.4.0)
-* [Libfabric v1.3](Provider-Feature-Matrix-v1.3.0)
-* [Libfabric v1.2](Provider-Feature-Matrix-v1.2.0)
+* [Libfabric v1.10](Provider-Feature-Matrix-v1.10.x)
+* [Libfabric v1.9](Provider-Feature-Matrix-v1.9.x)
+* [Libfabric v1.8](Provider-Feature-Matrix-v1.8.x)
+* [Libfabric v1.7](Provider-Feature-Matrix-v1.7.x)
+* [Libfabric v1.6](Provider-Feature-Matrix-v1.6.x)
+* [Libfabric v1.5](Provider-Feature-Matrix-v1.5.x)
+* [Libfabric v1.4](Provider-Feature-Matrix-v1.4.x)
+* [Libfabric v1.3](Provider-Feature-Matrix-v1.3.x)
+* [Libfabric v1.2](Provider-Feature-Matrix-v1.2.x)
