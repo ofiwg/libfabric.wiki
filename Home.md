@@ -14,7 +14,7 @@ Feel free to introduce yourself to the group.  We'll do our best to make you fee
 
 Once you are ready to send in some code, there a few housekeeping items you should know:
 
-* This project is under a dual license: BSD or GPLv2.  If your code contributions can not be given under this license scheme, then we can't accept it.
+* This project is under a dual license: BSD or GPLv2.  If your code contributions can not be given under this license scheme, or a compatible license (e.g. MIT), then we can't accept it.
 * All code submissions must be encumbrance free.  This does not necessarily mean that the code is free of any Intellectual Property, but it does mean that you are granting this project (and subsequently any other open source projects) the right to use that code royalty free in perpetuity in accordance with the patent terms of both the BSD and GPLv2 licenses.
 * All patches should contain a Signed-off-by: line to indicate your agreement with the above.
 * The coding style of this project resembles that of the [linux kernel](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/Documentation/CodingStyle), please match your contributions to the prevailing style in the files.
