@@ -10,6 +10,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
   - Update the version numbers in `include/rdma/fabric.h`
     - [ ] FI_VERSION_MAJOR should match first number in configure.ac
     - [ ] FI_VERSION_MINOR should match second number in configure.ac
+    - [ ] FI_REVISION_VERSION should match the revision value (x in v1.Y.x)
   - [ ] Update providers to support the version in fabric.h
     - Update ofi.h OFI_VERSION_LATEST
     - Tip: also search for .fi_version and FI_VERSION.
