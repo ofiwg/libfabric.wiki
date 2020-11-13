@@ -68,6 +68,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] `man/fi_udp.7.md`
       - [ ] `man/fi_usnic.7.md`
       - [ ] `man/fi_verbs.7.md`
+      - [ ] `man/fabric.7.md` - Update with any API/ABI updates
     - [ ] ...any other doc files that may not be included in this list
 - For fabtests:
   - Provide a release that matches the libfabric release number, even if there are no changes.
