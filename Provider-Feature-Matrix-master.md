@@ -23,7 +23,7 @@ O = optional mode bit
 C = same as that of Core provider.
 
 ***
-| **Endpoint Types**         |gni|nd |psm2|rxd|rxm|shm|tcp|Udp|verbs|efa|Usnic|psm3|
+| **Endpoint Types**         |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|
 | -------------------------- |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|:--:|
 | `FI_EP_DGRAM`              |✓  |:x:|✓   |:x:|:x:|:x:|   |✓  |\*   |✓  |✓    |✓   |
 | `FI_EP_MSG`                |✓  |✓  |:x: |:x:|:x:|:x:|✓  |:x:|✓    |:x:|:x:  |:x: |
