@@ -4,6 +4,8 @@ Tables are provided to show what level of conformance each provider supported at
 
 * [Libfabric master](Provider-Feature-Matrix-master)
 
+* [Libfabric v1.12](Provider-Feature-Matrix-v1.12.x)
+* [Libfabric v1.11](Provider-Feature-Matrix-v1.11.x)
 * [Libfabric v1.10](Provider-Feature-Matrix-v1.10.x)
 * [Libfabric v1.9](Provider-Feature-Matrix-v1.9.x)
 * [Libfabric v1.8](Provider-Feature-Matrix-v1.8.x)
