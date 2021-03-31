@@ -32,6 +32,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] ND provider
       - [ ] PSM provider
       - [ ] PSM2 provider
+      - [ ] PSM3 provider
       - [ ] RxD provider
       - [ ] RxM provider
       - [ ] SHM provider
