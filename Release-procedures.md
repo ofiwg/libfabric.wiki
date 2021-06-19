@@ -55,6 +55,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] UDP provider
       - [ ] usNIC provider
       - [ ] verbs provider
+      - [ ] copy changes from stable branch releases
     - Man pages
       - [ ] `man/fi_efa.7.md`
       - [ ] `man/fi_gni.7.md`
