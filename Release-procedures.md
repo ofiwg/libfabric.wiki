@@ -27,20 +27,6 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
     - [ ] Update the years in the copyright notices in `COPYING`
     - [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix) (PFM)
       - [ ] Add a link to this version's PFM on the main PFM wiki page
-      - [ ] EFA provider
-      - [ ] GNI provider
-      - [ ] ND provider
-      - [ ] PSM provider
-      - [ ] PSM2 provider
-      - [ ] PSM3 provider
-      - [ ] RxD provider
-      - [ ] RxM provider
-      - [ ] SHM provider
-      - [ ] Sockets provider
-      - [ ] TCP provider
-      - [ ] UDP provider
-      - [ ] usNIC provider
-      - [ ] verbs provider
     - `NEWS.md`
       - [ ] EFA provider
       - [ ] GNI provider
@@ -92,40 +78,16 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
   - [ ] Check that the version number and release date is correct in the installed man pages
 - [ ] Build and install fabtests (from a tarball)
 - [ ] Ensure fabtests `make distcheck` passes
-- Ensure all providers pass all (relevant) tests
-  - [ ] efa
-  - [ ] gni
-  - [ ] nd
-  - [ ] mlx
-  - [ ] psm
-  - [ ] psm2
-  - [ ] rxm
-  - [ ] shm
-  - [ ] sockets
-  - [ ] tcp
-  - [ ] udp
-  - [ ] usnic
-  - [ ] verbs
+- Ensure providers pass all (relevant) tests
+  - [ ] Open PR with release commit, but do not merge
+  - [ ] Wait for CI to complete successfully on PR, then close
 - Build and install previous version of libfabric (from a tarball)
 - Build and install previous version of fabtests against previous version of libfabric (from a tarball)
 - `rm -rf` the installation of the previous version of libfabric
 - Set `LD_LIBRARY_PATH` to point to the installation of the new libfabric
 - Re-run all fabtests and ensure that they still pass
-  - [ ] efa
-  - [ ] gni
-  - [ ] nd
-  - [ ] mlx
-  - [ ] psm
-  - [ ] psm2
-  - [ ] rxm
-  - [ ] shm
-  - [ ] sockets
-  - [ ] tcp
-  - [ ] udp
-  - [ ] usnic
-  - [ ] verbs
 
-## Test packaging
+## Test packaging - note external CI tests following steps
 
 - [ ] Ensure that building a libfabric source RPM works on a RHEL system
 - [ ] Ensure that building the libfabric binary RPMs (`libfabric` and `libfabric-devel`) work on a RHEL system
@@ -137,11 +99,8 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 ## Do the release
 
 - [ ] `git tag -a vX.Y.Z` on the libfabric master branch
-- [ ] `git tag -a vX.Y.Z` on the fabtests master branch
 - [ ] `git push --tags --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct.
-- [ ] `git push --tags --dry-run` to fabtests.  Remove `--dry-run` when you're convinced it is correct.
 - [ ] Make a libfabric release corresponding to the git tag on https://github.com/ofiwg/libfabric/releases
-- [ ] Make a fabtests release corresponding to the git tag on https://github.com/ofiwg/fabtests/releases
 - Copy the `man/*.[0-9].md` files from _exactly_ the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
   - [ ] Put them in `vX.Y.Z/man/`
   - [ ] Also put an `index.md` file in that directory (copy one from the prior releases and edit it to reflect this version, and add/remove any man pages as relevant for this release)
