@@ -57,6 +57,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] `man/fi_usnic.7.md`
       - [ ] `man/fi_verbs.7.md`
       - [ ] `man/fabric.7.md` - Update with any API/ABI updates
+      - [ ] `fabtests/man/fabtests.7.md`
     - [ ] ...any other doc files that may not be included in this list
 - For fabtests:
   - Provide a release that matches the libfabric release number, even if there are no changes.
@@ -103,6 +104,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] Make a libfabric release corresponding to the git tag on https://github.com/ofiwg/libfabric/releases
 - Copy the `man/*.[0-9].md` files from _exactly_ the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
   - [ ] Put them in `vX.Y.Z/man/`
+  - [ ] Also copy `fabtests/man/*.md` here
   - [ ] Also put an `index.md` file in that directory (copy one from the prior releases and edit it to reflect this version, and add/remove any man pages as relevant for this release)
 - Update the main `index.md` page:
   - [ ] Add links to the new libfabric and fabtests release tarballs
