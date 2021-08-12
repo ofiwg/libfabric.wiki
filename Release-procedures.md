@@ -33,6 +33,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] ND provider
       - [ ] PSM provider
       - [ ] PSM2 provider
+      - [ ] PSM3 provider
       - [ ] RxD provider
       - [ ] RxM provider
       - [ ] SHM provider
@@ -48,6 +49,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
       - [ ] `man/fi_nd.7.md`
       - [ ] `man/fi_psm.7.md`
       - [ ] `man/fi_psm2.7.md`
+      - [ ] `man/fi_psm3.7.md`
       - [ ] `man/fi_rxd.7.md`
       - [ ] `man/fi_rxm.7.md`
       - [ ] `man/fi_shm.7.md`
