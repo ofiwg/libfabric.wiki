@@ -31,7 +31,7 @@ C = same as that of Core provider.
 
 | **Primary Caps**   |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|opx|
 | ------------------ |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|:--:|:-:|
-| `FI_ATOMIC`        |✓  |:x:|✓  |✓  |✓  |✓ |:x:|:x:|\*   |\*| :x: |✓   |   |
+| `FI_ATOMIC`        |✓  |:x:|✓  |✓  |✓  |✓ |:x:|:x:|\*   |:x:| :x: |✓   |   |
 | `FI_COLLECTIVE`    |   |   |    |   |✓  |   |   |   |     |   | :x: |    |   |
 | `FI_DIRECTED_RECV` |✓  |:x:|✓   |✓ |✓  |✓ |:x:|:x:|:x:  |✓  | :x: |✓   |   |
 | `FI_HMEM`          |   |   |    |   |   | ✓ |   |   |  ✓ |✓  | :x: | ✓  |   |
