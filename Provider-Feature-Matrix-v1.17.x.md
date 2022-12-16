@@ -31,15 +31,15 @@ C = same as that of Core provider.
 
 | **Primary Caps**   |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|opx|
 | ------------------ |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|:--:|:-:|
-| `FI_ATOMIC`        |✓  |:x:|✓  |✓  |✓  |✓ |:x:|:x:|\*   |:x:| :x: |✓   |   |
+| `FI_ATOMIC`        |✓  |:x:|✓  |✓  |✓  |✓ |:x:|:x:|\*   |:x:| :x: |✓   |✓  |
 | `FI_COLLECTIVE`    |   |   |    |   |✓  |   |   |   |     |   | :x: |    |   |
-| `FI_DIRECTED_RECV` |✓  |:x:|✓   |✓ |✓  |✓ |:x:|:x:|:x:  |✓  | :x: |✓   |   |
+| `FI_DIRECTED_RECV` |✓  |:x:|✓   |✓ |✓  |✓ |:x:|:x:|:x:  |✓  | :x: |✓   |✓  |
 | `FI_HMEM`          |   |   |    |   |   | ✓ |   |   |  ✓ |✓  | :x: | ✓  |   |
-| `FI_MSG`           |✓  |✓  |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓  |✓   |✓   |   |
-| `FI_MULTICAST`     |:x:|:x:|:x: |:x:|:x:|:x:|   |\* |:x:  |:x:| :x: |:x: |   |
-| `FI_NAMED_RX_CTX`  |✓  |:x:|✓  |:x:|:x:|:x:|   |:x:|:x:  |:x:| :x: |✓   |   |
-| `FI_RMA`           |✓  |✓  |✓  |✓  |✓ |✓  |✓ |:x:|\*   |\* | :x: |✓   |   |
-| `FI_TAGGED`        |✓  |:x:|✓  |✓  |✓ |✓  |:x:|:x:|\*   |\* | :x: |✓   |   |
+| `FI_MSG`           |✓  |✓  |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓  |✓   |✓   |✓  |
+| `FI_MULTICAST`     |:x:|:x:|:x: |:x:|:x:|:x:|   |\* |:x:  |:x:| :x: |:x: |✓  |
+| `FI_NAMED_RX_CTX`  |✓  |:x:|✓  |:x:|:x:|:x:|   |:x:|:x:  |:x:| :x: |✓   |✓  |
+| `FI_RMA`           |✓  |✓  |✓  |✓  |✓ |✓  |✓ |:x:|\*   |\* | :x: |✓   |✓  |
+| `FI_TAGGED`        |✓  |:x:|✓  |✓  |✓ |✓  |:x:|:x:|\*   |\* | :x: |✓   |✓  |
 | `FI_VARIABLE_MSG`  |:x:|:x:|:x: |:x:|:x:|:x:|:x:|:x:|:x:  |:x:| :x: |:x: |   |
 
 | **Primary Mods**   |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|opx|
@@ -54,23 +54,23 @@ C = same as that of Core provider.
 | **Secondary Caps** |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|opx|
 | ------------------ |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|:--:|:-:|
 | `FI_FENCE`         |✓  |:x:|:x: |:x:|:x:|:x:|:x:|:x:|:x:  |:x:|:x:  |:x: |   |
-| `FI_LOCAL_COMM`    |✓  |:x:|✓  | C | C |✓  |✓  |✓ |✓    |✓  |:x:  |✓   |   |
-| `FI_MULTI_RECV`    |✓  |:x:|✓  |✓  |✓  |✓ |   |:x:|\*   |✓  |:x:  |✓   |   |
-| `FI_REMOTE_COMM`   |✓  |✓  |✓  |✓  |C  |:x:|✓  |✓ |✓   |✓  |✓    |✓   |   |
+| `FI_LOCAL_COMM`    |✓  |:x:|✓  | C | C |✓  |✓  |✓ |✓    |✓  |:x:  |✓   |✓  |
+| `FI_MULTI_RECV`    |✓  |:x:|✓  |✓  |✓  |✓ |   |:x:|\*   |✓  |:x:  |✓   |✓  |
+| `FI_REMOTE_COMM`   |✓  |✓  |✓  |✓  |C  |:x:|✓  |✓ |✓   |✓  |✓    |✓   |✓  |
 | `FI_RMA_EVENT`     |✓  |:x:|✓  |✓  |:x:|✓  |   |   |:x:  |:x:|:x:  |✓   |   |
 | `FI_RMA_PMEM`      |:x:|:x:|:x: |:x:|:x:|:x:|✓  |:x:|:x:  |:x:|:x:  |:x: |   |
 | `FI_SHARED_AV`     |   |   |✓   |:x:|:x:|:x:|   |   |     |:x:|:x:  |✓   |   |
-| `FI_SOURCE`        |✓  |   |✓  |✓  |✓  |✓ |   |✓  |:x:  |✓  |✓   |✓   |   |
+| `FI_SOURCE`        |✓  |   |✓  |✓  |✓  |✓ |   |✓  |:x:  |✓  |✓   |✓   |✓  |
 | `FI_SOURCE_ERR`    |✓  |   |✓  |   | ? |:x:|   |?  | ?   |\* |:x:  |✓   |   |
 | `FI_TRIGGER`       |✓  |:x:|✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:  |✓   |   |
 | `FI_RMA_PMEM`      |   |   |    |   |   |   |   |   |     |   |:x:  |    |   |
 
 | **Modes**              |gni|nd |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|usnic|psm3|opx|
 | ---------------------- |:-:|:-:|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:---:|:--:|:-:|
-| `FI_ASYNC_IOV`         |   |   |    |   |   |   |   |   |     |   |     |    |   |
+| `FI_ASYNC_IOV`         |   |   |    |   |   |   |   |   |     |   |     |    | R |
 | `FI_BUFFERED_RECV`     |   |   |    |   |   |   |   |   |     |   |     |    |   |
 | `FI_CONTEXT`           |   |R  | R  |   |O  |   |   |   |     |   |     | R  |   |
-| `FI_CONTEXT2`          |   |   |    |   |   |   |   |   |     |   |     |    |   |
+| `FI_CONTEXT2`          |   |   |    |   |   |   |   |   |     |   |     |    | R |
 | `FI_LOCAL_MR (compat)` |   |R  |    |   |O  |   |   |   |R    |   |R    |    |   |
 | `FI_MSG_PREFIX`        |   |   |    |   |   |   |   |   |     |   |     |    |   |
 | `FI_NOTIFY_FLAGS_ONLY` |   |   |    |   |   |   |   |   |     |   |     |    |   |
