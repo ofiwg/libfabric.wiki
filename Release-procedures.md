@@ -88,4 +88,5 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] Ensure that new Github milestones exist in `ofiwg/libfabric` and `ofiwg/fabtests` for the next release
 - [ ] Update the libfabric version number in `configure.ac` to `<NEXT_VERSION>a1`
 - [ ] Update the fabtests version number in `configure.ac` to `<NEXT_VERSION>a1`
-- [ ] Send an email to the `ofiwg` mailing list announcing the release
+- [ ] Update the libfabric version number in `include/windows/config.h` to `<NEXT_VERSION>a1`
+- [ ] Send an email to the `ofiwg` mailing list and the `libfabric-users` mailing list announcing the release
