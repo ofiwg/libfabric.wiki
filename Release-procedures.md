@@ -54,7 +54,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] Ensure fabtests `make distcheck` passes
 - Ensure providers pass all (relevant) tests
   - [ ] Open PR with release commit, but do not merge
-  - [ ] Wait for CI to complete successfully on PR, then close
+  - [ ] Wait for CI to complete successfully on PR
 - Build and install previous version of libfabric (from a tarball)
 - Build and install previous version of fabtests against previous version of libfabric (from a tarball)
 - `rm -rf` the installation of the previous version of libfabric
@@ -73,7 +73,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 ## Do the release
 
 - [ ] `git tag -a vX.Y.Z` on the libfabric master branch
-- [ ] `git push --tags --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct.
+- [ ] `git push --tags --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct. The corresponding PR will be closed automatically by the push.
 - [ ] Make a libfabric release corresponding to the git tag on https://github.com/ofiwg/libfabric/releases
 - Copy the `man/*.[0-9].md` files from _exactly_ the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
   - [ ] Put them in `vX.Y.Z/man/`
