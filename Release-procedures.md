@@ -4,7 +4,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 
 - For libfabric:
   - [ ] For new minor releases, make stable v1.Y.x branch
-  - [ ] Cherry-pick relevant commits from master
+  - [ ] Cherry-pick relevant commits from main
   - [ ] Update the libfabric version number in `configure.ac` to the final release version
   - [ ] Update the version number in include/windows/config.h
   - Update the version numbers in `include/rdma/fabric.h`
