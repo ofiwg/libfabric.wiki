@@ -1,4 +1,22 @@
-| libfabric version | ABI version | Updated Symbols |
+### Terminology
+* **API version**: the version defined by `FI_MAJOR_VERSION` and `FI_MINOR_VERSION` in `<rdma/fabric.h>`
+* **ABI version**: the version of global symbols, as defined in `libfabric.map`
+
+### Rule for compatibility
+
+> `(va1 <= va2 <= va3) && (vb1 <= vb2 <= vb3)`
+
+Where:
+* `va1`: API version passed to `fi_getinfo()`
+* `va2`: API version of the provider used at runtime (same as `va3` for built-in providers)
+* `va3`: API version of the libfabric core used at runtime
+* `vb1`: ABI version of the libfabric library the application is linked with
+* `vb2`: ABI version of the provider used at runtime (same as `vb3` for built-in providers)
+* `vb3`: ABI version of the libfabric core used at runtime
+
+### Version history
+
+| API version | ABI version | Updated Symbols |
 |:--:|:-: | :-: |
 | 1.4 | 1.0 | |
 | 1.5 | 1.1 | fi_getinfo, fi_freeinfo, fi_dupinfo, fi_fabric |
