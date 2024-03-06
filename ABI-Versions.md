@@ -2,7 +2,7 @@
 * **API version**: the version defined by `FI_MAJOR_VERSION` and `FI_MINOR_VERSION` in `<rdma/fabric.h>`
 * **ABI version**: the version of global symbols, as defined in `libfabric.map`
 
-### Rule for run-time compatibility
+### Rule for runtime compatibility
 
 > `(va1 <= va2 <= va3) && (vb1 <= vb2 <= vb3)`
 
