@@ -16,7 +16,7 @@ Where:
 
 ### Version history
 
-| API version | ABI version | Updated Symbols |
+| API | ABI | Updated Symbols |
 |:--:|:-: | :-: |
 | 1.4 | 1.0 | |
 | 1.5 | 1.1 | fi_getinfo, fi_freeinfo, fi_dupinfo, fi_fabric |
