@@ -16,6 +16,8 @@ R = required mode bit
 
 O = optional mode bit
 
+H = required mode bit for HMEM support
+
 ` ` (no mark) = not applicable or not needed
 
 ? = provider hasn't been assessed yet for this feature
@@ -77,6 +79,7 @@ C = same as that of Core provider.
 | ------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
 | `FI_MR_ALLOCATED`         |    |   |C  |   |   |   |R    |R  |R  |    |   |O  |
 | `FI_MR_ENDPOINT`          |    |   |   |   |   |   |     |   |   |    |   |R  |
+| `FI_MR_HMEM`              |    |   |   |   |   |   |H    |   |   |    |   |   |
 | `FI_MR_LOCAL`             |    |   |C  |   |   |   |R    |   |   |    |   |   |
 | `FI_MR_PROV_KEY`          |    |   |C  |   |   |   |R    |R  |R  |    |   |O  |
 | `FI_MR_MMU_NOTIFY`        |    |   |   |   |   |   |     |   |   |    |   |   |
