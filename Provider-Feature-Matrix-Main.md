@@ -37,8 +37,8 @@ C = same as that of Core provider.
 | `FI_HMEM`          |:x: |:x:|✓ | ✓ |:x:|:x:|  ✓ |✓  |✓  |✓   |✓  |✓ |
 | `FI_MSG`           |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓  |✓  |✓   |✓  |✓ |
 | `FI_MULTICAST`     |:x: |:x:|:x:|:x:|:x:|\* |:x:  |:x:|:x:|:x: |:x:|:x:|
-| `FI_NAMED_RX_CTX`  |✓  |:x:|:x:|:x:|   |:x:|:x:  |:x:|:x:|✓   |:x:|✓ |
-| `FI_RMA`           |✓  |✓  |✓ |✓  |✓ |:x:|\*   |\* |✓  |✓   |✓  |✓ |
+| `FI_NAMED_RX_CTX`  |✓  |:x:|:x:|:x:|:x: |:x:|:x:  |:x:|:x:|✓   |:x:|✓ |
+| `FI_RMA`           |✓  |✓  |✓ |✓  |✓  |:x:|\*   |\* |✓  |✓   |✓  |✓ |
 | `FI_TAGGED`        |✓  |✓  |✓ |✓  |:x:|:x:|\*   |\* |✓  |✓   |✓  |✓ |
 
 | **Primary Mods**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|ucx|psm3|opx|cxi|
@@ -54,15 +54,15 @@ C = same as that of Core provider.
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
 | `FI_FENCE`         |:x: |:x:|:x:|:x:|:x:|:x:|:x:  |:x:|:x:|:x: |:x:|✓ |
 | `FI_LOCAL_COMM`    |✓  | C | C |✓  |✓  |✓ |✓    |✓  |✓  |✓  |✓  |✓ |
-| `FI_MULTI_RECV`    |✓  |✓  |✓  |✓ |   |:x:|\*   |✓  |✓  |✓  |\*  |✓ |
+| `FI_MULTI_RECV`    |✓  |✓  |✓  |✓ |✓  |:x:|\*   |✓  |✓  |✓  |\*  |✓ |
 | `FI_REMOTE_COMM`   |✓  |✓  |C  |:x:|✓  |✓ |✓   |✓  |✓  |✓   |✓  |✓ |
-| `FI_RMA_EVENT`     |✓  |✓  |:x:|✓  |   |   |:x:  |:x:|:x:|✓   |?  |✓ |
+| `FI_RMA_EVENT`     |✓  |✓  |:x:|✓  |✓  |   |:x:  |:x:|:x:|✓   |?  |✓ |
 | `FI_RMA_PMEM`      |:x:|:x: |:x:|:x:|✓  |:x:|:x:  |:x:|:x:|:x: |:x:|:x:|
-| `FI_SHARED_AV`     |✓  |:x: |:x:|:x:|   |   |     |:x:|:x:|✓  |?  |:x:|
-| `FI_SOURCE`        |✓  |✓  |✓  |✓ |   |✓  |:x:  |✓  |:x:|✓  |✓  |✓ |
-| `FI_SOURCE_ERR`    |✓  |   | ? |:x:|   |?  | ?   |\* |:x:|✓   |?  |✓ |
+| `FI_SHARED_AV`     |✓  |:x: |:x:|:x:|:x:|   |     |:x:|:x:|✓  |?  |:x:|
+| `FI_SOURCE`        |✓  |✓  |✓  |✓ |✓  |✓  |:x:  |✓  |:x:|✓  |✓  |✓ |
+| `FI_SOURCE_ERR`    |✓  |   | ? |:x:|:x:|?  | ?   |\* |:x:|✓   |?  |✓ |
 | `FI_TRIGGER`       |✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |?  |✓ |
-| `FI_RMA_PMEM`      |   |   |   |   |   |   |     |   |:x:|    |:x:|:x:|
+| `FI_RMA_PMEM`      |   |   |   |   |✓  |   |     |   |:x:|    |:x:|:x:|
 
 | **Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|ucx|psm3|opx|cxi|
 | ---------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
@@ -90,11 +90,11 @@ C = same as that of Core provider.
 
 | **Additional Features**      |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|ucx|psm3|opx|cxi|
 | ---------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
-| FABRIC_DIRECT                |✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |✓  |:x:|
-| FI_RM_ENABLED                |✓  |   |✓  |✓  |✓  |✓ |\*   |:x:|:x:|✓   |✓  |✓ |
-| Scalable endpoints           |✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |:x:|:x:|
-| Counters (local operations)  |✓  |✓ |✓  |✓  |:x:|:x:|\*   |\* |✓  |✓   |✓  |✓ |
-| Counters (remote operations) |✓   |✓ |   |✓  |:x:|:x:|     |   |:x:|✓   |✓  |✓ |
+| FABRIC_DIRECT                |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |✓  |:x:|
+| FI_RM_ENABLED                |✓   |   |✓ |✓  |✓  |✓ |\*   |:x:|:x:|✓   |✓  |✓ |
+| Scalable endpoints           |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |:x:|:x:|
+| Counters (local operations)  |✓   |✓  |✓ |✓  |:x:|:x:|\*   |\* |✓  |✓   |✓  |✓ |
+| Counters (remote operations) |✓   |✓  |  |✓  |:x:|:x:|     |   |:x:|✓   |✓  |✓ |
 
 ***
 Note: The following providers are supported and maintained, but feature frozen: bgq, psm, and sockets.  See the v1.8 provider feature matrix for API support details.  Out of tree and closed source providers are not listed.  Please contact those vendors directly.
