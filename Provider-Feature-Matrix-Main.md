@@ -33,13 +33,13 @@ C = same as that of Core provider.
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
 | `FI_ATOMIC`        |✓  |✓  |✓  |✓ |:x:|:x:|\*   |:x:|:x:|✓   |✓  |✓ |
 | `FI_COLLECTIVE`    |    |   |✓  |   |   |   |     |   |:x:|   |:x:|✓ |
-| `FI_DIRECTED_RECV` |✓   |✓ |✓  |✓ |:x:|:x:|:x:  |✓  |:x:|✓   |✓  |✓ |
+| `FI_DIRECTED_RECV` |✓   |✓ |✓  |✓ |✓  |:x:|:x:  |✓  |:x:|✓   |✓  |✓ |
 | `FI_HMEM`          |:x: |:x:|✓ | ✓ |:x:|:x:|  ✓ |✓  |✓  |✓   |✓  |✓ |
 | `FI_MSG`           |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓  |✓  |✓   |✓  |✓ |
 | `FI_MULTICAST`     |:x: |:x:|:x:|:x:|:x:|\* |:x:  |:x:|:x:|:x: |:x:|:x:|
 | `FI_NAMED_RX_CTX`  |✓  |:x:|:x:|:x:|:x: |:x:|:x:  |:x:|:x:|✓   |:x:|✓ |
 | `FI_RMA`           |✓  |✓  |✓ |✓  |✓  |:x:|\*   |\* |✓  |✓   |✓  |✓ |
-| `FI_TAGGED`        |✓  |✓  |✓ |✓  |:x:|:x:|\*   |\* |✓  |✓   |✓  |✓ |
+| `FI_TAGGED`        |✓  |✓  |✓ |✓  |✓  |:x:|\*   |\* |✓  |✓   |✓  |✓ |
 
 | **Primary Mods**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|ucx|psm3|opx|cxi|
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
@@ -92,8 +92,8 @@ C = same as that of Core provider.
 | FABRIC_DIRECT                |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |✓  |:x:|
 | FI_RM_ENABLED                |✓   |   |✓ |✓  |✓  |✓ |\*   |:x:|:x:|✓   |✓  |✓ |
 | Scalable endpoints           |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |:x:|:x:|
-| Counters (local operations)  |✓   |✓  |✓ |✓  |:x:|:x:|\*   |\* |✓  |✓   |✓  |✓ |
-| Counters (remote operations) |✓   |✓  |  |✓  |:x:|:x:|     |   |:x:|✓   |✓  |✓ |
+| Counters (local operations)  |✓   |✓  |✓ |✓  |✓  |:x:|\*   |\* |✓  |✓   |✓  |✓ |
+| Counters (remote operations) |✓   |✓  |  |✓  |✓  |:x:|     |   |:x:|✓   |✓  |✓ |
 
 ***
 Note: The following providers are supported and maintained, but feature frozen: bgq, psm, and sockets.  See the v1.8 provider feature matrix for API support details.  Out of tree and closed source providers are not listed.  Please contact those vendors directly.
