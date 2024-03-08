@@ -62,7 +62,6 @@ C = same as that of Core provider.
 | `FI_SOURCE`        |✓  |✓  |✓  |✓ |✓  |✓  |:x:  |✓  |:x:|✓  |✓  |✓ |
 | `FI_SOURCE_ERR`    |✓  |   | ? |:x:|:x:|?  | ?   |\* |:x:|✓   |?  |✓ |
 | `FI_TRIGGER`       |✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:|:x:|✓   |?  |✓ |
-| `FI_RMA_PMEM`      |   |   |   |   |✓  |   |     |   |:x:|    |:x:|:x:|
 
 | **Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|ucx|psm3|opx|cxi|
 | ---------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|
