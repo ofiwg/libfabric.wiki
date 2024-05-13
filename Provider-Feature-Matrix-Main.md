@@ -99,4 +99,3 @@ C = same as that of Core provider.
 | Counters (remote operations) |✓   |✓  |  |✓  |✓  |:x:|     |   |:x:|✓   |✓  |✓ |
 
 ***
-Note: The following providers are supported and maintained, but feature frozen: bgq, psm, and sockets.  See the v1.8 provider feature matrix for API support details.  Out of tree and closed source providers are not listed.  Please contact those vendors directly.
