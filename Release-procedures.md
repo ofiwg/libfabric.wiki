@@ -3,7 +3,7 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 ## Make a perfect tarball
 
 - For libfabric:
-  - [ ] For new minor releases, make stable v1.Y.x branch
+  - [ ] For new minor releases (v1.Y.0), make stable v1.Y.x branch
   - [ ] Cherry-pick relevant commits from main
   - [ ] Update the libfabric version number in `configure.ac` to the final release version
   - [ ] Update the version number in include/windows/config.h
@@ -15,8 +15,8 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
     - This should update automatically with above changes.
   - [ ] Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
     - General rule, bug fix release: c:r+1:a
-    - General rule, major release: c+1:0:a+1
-    - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes.
+    - General rule, minor release: c+1:0:a+1
+    - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes. Note: given version c:r:a, the installed library be named as libfabric.so.v.a.r, where v = c-a.
     - Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
     - Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
     - Pro tip: run `git log <last_version_tag>..HEAD -- include/rdma`
