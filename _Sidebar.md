@@ -5,4 +5,4 @@
 * [Protocol Versions](https://github.com/ofiwg/libfabric/wiki/Protocol-Versions)
 * [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix)
 * [Release Procedures](https://github.com/ofiwg/libfabric/wiki/Release-procedures)
-* 
+* [Verbs Provider on Multi-NIC Systems](https://github.com/ofiwg/libfabric/wiki/Verbs-Provider-on-Multi%E2%80%90NIC-Systems)
