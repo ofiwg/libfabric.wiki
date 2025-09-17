@@ -1,1 +1,2 @@
-[Home](https://github.com/ofiwg/libfabric/wiki)
+Table of Contents
+* [Home](https://github.com/ofiwg/libfabric/wiki)
