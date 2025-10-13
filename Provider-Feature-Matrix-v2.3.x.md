@@ -71,7 +71,7 @@ C = same as that of Core provider.
 | `FI_ASYNC_IOV`         |    |   |   |   |   |   |     |   |   |    | R |   |   |
 | `FI_BUFFERED_RECV`     |    |   |   |   |   |   |     |   |   |    |   |   |   |
 | `FI_CONTEXT`           | R  |   |O  |   |   |   |     |   |   | R  |   |   |   |
-| `FI_CONTEXT2`          |    |   |   |   |   |   |     |   |   |    | R |   |   |
+| `FI_CONTEXT2`          |    |   |   |   |   |   |     |   |   |    |   |   |   |
 | `FI_LOCAL_MR (compat)` |    |   |O  |   |   |   |R    |   |   |    |   |   |   |
 | `FI_MSG_PREFIX`        |    |   |   |   |   |   |     |   |   |    |   |   |   |
 | `FI_RX_CQ_DATA`        |    |   |   |   |   |   |R    |   |   |    |   |   |   |
@@ -80,7 +80,7 @@ C = same as that of Core provider.
 | ------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-:|:-:|:--:|:-:|:-:|:-:|
 | `FI_MR_ALLOCATED`         |    |   |C  |   |   |   |R    |R  |R  |    |   |O  |   |
 | `FI_MR_ENDPOINT`          |    |   |   |   |   |   |     |   |   |    |   |R  |   |
-| `FI_MR_HMEM`              |    |   |   |   |   |   |H    |   |   |    |   |   |   |
+| `FI_MR_HMEM`              |    |   |   |   |   |   |H    |   |   |    | H |   |   |
 | `FI_MR_LOCAL`             |    |   |C  |   |   |   |R    |   |   |    |   |   |   |
 | `FI_MR_PROV_KEY`          |    |   |C  |   |   |   |R    |R  |R  |    |   |O  |   |
 | `FI_MR_MMU_NOTIFY`        |    |   |   |   |   |   |     |   |   |    |   |   |   |
