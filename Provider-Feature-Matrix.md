@@ -4,6 +4,7 @@ Tables are provided to show what level of conformance each provider supported at
 
 * [Libfabric main](Provider-Feature-Matrix-main)
 
+* [Libfabric v2.4](Provider-Feature-Matrix-v2.4.x)
 * [Libfabric v2.3](Provider-Feature-Matrix-v2.3.x)
 * [Libfabric v2.2](Provider-Feature-Matrix-v2.2.x)
 * [Libfabric v2.1](Provider-Feature-Matrix-v2.1.x)
