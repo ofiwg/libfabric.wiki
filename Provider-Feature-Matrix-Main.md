@@ -33,7 +33,7 @@ C = same as that of Core provider.
 | `FI_EP_MSG`                |:x: |:x:|:x:|:x:|✓  |:x:|✓   |:x:    |:x:           |:x:|:x: |:x:|:x:|:x:|
 | `FI_EP_RDM`                |✓   |✓  |✓  |✓  |✓  |U  |U   |✓      |✓             |✓ |✓   |✓  |✓ |✓ |
 
-| **Primary Caps**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Primary Caps**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_ATOMIC`        |✓  |✓  |✓  |✓ |:x:|:x:|\*   |✓      |:x:           |:x:|✓   |✓  |✓ |:x:|
 | `FI_COLLECTIVE`    |    |   |✓  |   |   |   |     |       |              |:x:|   |:x:|✓ |:x:|
