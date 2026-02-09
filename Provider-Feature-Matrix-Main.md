@@ -1,6 +1,6 @@
 The tables below indicate which features are supported by which in-tree libfabric providers.
 
-**Note**: The efa provider has two fabric types, `efa` and `efa-direct`. For detailed comparison between `efa/efa` vs `efa/efa-direct`, please refer to the [EFA Provider Documentation](https://github.com/ofiwg/libfabric/blob/main/prov/efa/docs/efa_fabric_comparison.md#feature-support-matrix).
+**Note**: The efa provider has two fabric types, `efa` and `efa-direct`. For detailed comparison between `efa` vs `efa-direct`, please refer to the [EFA Provider Documentation](https://github.com/ofiwg/libfabric/blob/main/prov/efa/docs/efa_fabric_comparison.md#feature-support-matrix).
 
 
 ***
@@ -27,7 +27,7 @@ H = required mode bit for HMEM support
 C = same as that of Core provider.
 
 ***
-| **Endpoint Types**         |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Endpoint Types**         |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | -------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_EP_DGRAM`              |✓   |:x:|:x:|:x:|:x:|✓  |\*  |✓      |:x:           |:x:|✓   |\* |:x:|:x:|
 | `FI_EP_MSG`                |:x: |:x:|:x:|:x:|✓  |:x:|✓   |:x:    |:x:           |:x:|:x: |:x:|:x:|:x:|
@@ -46,7 +46,7 @@ C = same as that of Core provider.
 | `FI_TAGGED`        |✓  |✓  |✓ |✓  |✓  |:x:|\*   |✓     |:x:           |✓  |✓   |✓  |✓ |✓ |
 | `FI_PEER`          |:x: |:x:|✓ |✓  |:x:|:x:|:x:  |:x:    |:x:           |:x: |:x: |:x:|✓ |:x:|
 
-| **Primary Mods**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Primary Mods**   |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_READ`          |✓  |✓  |✓ |✓  |✓  |:x:|✓   |✓      |✓             |✓  |✓  |✓  |✓  |:x:|
 | `FI_RECV`          |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓      |✓             |✓  |✓  |✓  |✓  |✓ |
@@ -55,7 +55,7 @@ C = same as that of Core provider.
 | `FI_SEND`          |✓  |✓  |✓ |✓  |✓  |✓  |✓   |✓      |✓             |✓  |✓  |✓  |✓  |✓ |
 | `FI_WRITE`         |✓  |✓  |✓ |✓  |✓  |:x:|✓   |✓      |✓             |✓  |✓  |✓  |✓  |:x:|
 
-| **Secondary Caps** |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Secondary Caps** |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ------------------ |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_FENCE`         |:x: |:x:|:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|:x: |:x:|✓ |:x:|
 | `FI_LOCAL_COMM`    |✓  | C | C |✓  |✓  |✓ |✓    |✓      |✓             |✓  |✓  |✓  |✓ |✓ |
@@ -68,7 +68,7 @@ C = same as that of Core provider.
 | `FI_SOURCE_ERR`    |✓  |   | ? |:x:|:x:|?  | ?   |:x:    |:x:           |:x:|✓   |?  |✓ |C |
 | `FI_TRIGGER`       |✓  |   |:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|✓   |?  |✓ |:x:|
 
-| **Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ---------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_ASYNC_IOV`         |    |   |   |   |   |   |     |       |              |   |    | R |   |   |
 | `FI_BUFFERED_RECV`     |    |   |   |   |   |   |     |       |              |   |    |   |   |   |
@@ -78,7 +78,7 @@ C = same as that of Core provider.
 | `FI_MSG_PREFIX`        |    |   |   |   |   |   |     |       |              |   |    |   |   |   |
 | `FI_RX_CQ_DATA`        |    |   |   |   |   |   |R    |       |O             |   |    |   |   |   |
 
-| **MR Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **MR Modes**              |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | `FI_MR_ALLOCATED`         |    |   |C  |   |   |   |R    |R      |R             |R  |    |   |O  |   |
 | `FI_MR_ENDPOINT`          |    |   |   |   |   |   |     |       |              |   |    |   |R  |   |
@@ -93,7 +93,7 @@ C = same as that of Core provider.
 | `FI_MR_SCALABLE (compat)` |✓   |   |C  |✓  |O  |✓  |:x: |:x:    |:x:           |:x:|✓  | ✓ |   |   |
 
 
-| **Additional Features**      |psm2|rxd|rxm|shm|tcp|udp|verbs|efa/efa|efa/efa-direct|ucx|psm3|opx|cxi|lnx|
+| **Additional Features**      |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ---------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
 | FABRIC_DIRECT                |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|✓   |✓  |:x:|:x:|
 | FI_RM_ENABLED                |✓   |   |✓ |✓  |✓  |✓ |\*   |\*     |\*            |:x:|✓   |✓  |✓ |✓ |
