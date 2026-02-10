@@ -13,4 +13,4 @@ done
 # clean the ARP cache
 ip -s -s neigh flush all
 ```
-On the other hand, if the NICs are configured in different IP subnet, then RDMA-CM can only connect NICs in the same IP subnet. This basically divides the NICs into multiple planes that cannot cross-talk.  
+On the other hand, if the NICs are configured in different IP subnets, then RDMA-CM can only connect NICs in the same IP subnet. This basically divides the NICs into multiple planes that cannot crosstalk.  
