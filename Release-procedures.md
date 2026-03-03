@@ -3,20 +3,20 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 ## Make a perfect tarball
 
 - For libfabric:
-  - [ ] For new minor releases (v1.Y.0), make stable v1.Y.x branch
+  - [ ] For new minor releases (v2.Y.0 where Y is changing), make stable `v2.Y.x` branch. This is done after rc1. For rc1 this step is skipped.
   - [ ] Cherry-pick relevant commits from main
   - [ ] Update the libfabric version number in `configure.ac` to the final release version
   - [ ] Update the version number in include/windows/config.h
   - Update the version numbers in `include/rdma/fabric.h`
     - [ ] FI_VERSION_MAJOR should match first number in configure.ac
     - [ ] FI_VERSION_MINOR should match second number in configure.ac
-    - [ ] FI_REVISION_VERSION should match the revision value (x in v1.Y.x)
+    - [ ] FI_REVISION_VERSION should match the revision value (x in v2.Y.x)
   - [ ] Update providers to support the version in fabric.h
     - This should update automatically with above changes.
   - [ ] Update the shared library version number(s) in `Makefile.am` [per the GNU Libtool shared library version number rules](https://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html)
     - General rule, bug fix release: c:r+1:a
     - General rule, minor release: c+1:0:a+1
-    - Always check the libtool rules, but as *general* rules:  Stable releases (v1.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v1.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes. Note: given version c:r:a, the installed library will be named as libfabric.so.v.a.r, where v = c-a.
+    - Always check the libtool rules, but as *general* rules:  Stable releases (v2.x.y - where y is updated) should never see API changes; stable release c:r:a versions should normally be updated to c:r+1:a.  Minor releases (v2.x.0 - where x is updated) may see API additions or backwards compatible API changes.  If there are no API changes, minor release c:r:a versions should be updated to c:r+10:a relative to the highest numbered stable release.  The r+10 allows for up to 9 additional stable releases without resulting in a collision in the release numbers.  If there are new APIs or backwards compatible changes, update c:r:a to c+1:0:a+1.  Just say no to all non-compatible API changes. Note: given version c:r:a, the installed library will be named as libfabric.so.v.a.r, where v = c-a.
     - Pro tip: run `git log --stat --no-merges > log.txt` as the head of the master
     - Examine this file all the way back to the Git tag for the previous release; look for changes to files in `src/`, `include/`, and `include/rdma` to help determine if the `c:r:a` version values need to change
     - Pro tip: run `git log <last_version_tag>..HEAD -- include/rdma`
@@ -75,18 +75,19 @@ Update this procedure with any new providers.  Copy/paste markdown as new issue 
 - [ ] `git tag -a vX.Y.Z` on the libfabric master branch
 - [ ] `git push --tags --dry-run` to libfabric.  Remove `--dry-run` when you're convinced it is correct. The corresponding PR will be closed automatically by the push.
 - [ ] Make a libfabric release corresponding to the git tag on https://github.com/ofiwg/libfabric/releases
-- Copy the `man/*.[0-9].md` files from _exactly_ the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
-  - [ ] Put them in `vX.Y.Z/man/`
-  - [ ] Also copy `fabtests/man/*.md` here
-  - [ ] Also put an `index.md` file in that directory (copy one from the prior releases and edit it to reflect this version, and add/remove any man pages as relevant for this release)
-- Update the main `index.md` page:
-  - [ ] Add links to the new libfabric and fabtests release tarballs
-  - [ ] Add link for the man pages for this release
-- [ ] Close the relevant Github milestone in `ofiwg/libfabric` and `ofiwg/fabtests`
-- [ ] Make a new milestone for the release after this one (e.g., v1.Y.x+1 or v1.Y+1.0)
-- [ ] Re-target all open issues for an appropriate future milestone
-- [ ] Ensure that new Github milestones exist in `ofiwg/libfabric` and `ofiwg/fabtests` for the next release
-- [ ] Update the libfabric version number in `configure.ac` to `<NEXT_VERSION>a1`
-- [ ] Update the fabtests version number in `configure.ac` to `<NEXT_VERSION>a1`
-- [ ] Update the libfabric version number in `include/windows/config.h` to `<NEXT_VERSION>a1`
+- Do the following steps for the GA release. Skip them for the RCs.
+  - Copy the `man/*.[0-9].md` files from _exactly_ the same Git hash that was used to make the official tarball to the `gh-pages` branch of the libfabric Git repo
+    - [ ] Put them in `vX.Y.Z/man/`
+    - [ ] Also copy `fabtests/man/*.md` here
+    - [ ] Also put an `index.md` file in that directory (copy one from the prior releases and edit it to reflect this version, and add/remove any man pages as relevant for this release)
+  - Update the main `index.md` page:
+    - [ ] Add links to the new libfabric and fabtests release tarballs
+    - [ ] Add link for the man pages for this release
+  - [ ] Close the relevant Github milestone in `ofiwg/libfabric` and `ofiwg/fabtests`
+  - [ ] Make a new milestone for the release after this one (e.g., v1.Y.x+1 or v1.Y+1.0)
+  - [ ] Re-target all open issues for an appropriate future milestone
+  - [ ] Ensure that new Github milestones exist in `ofiwg/libfabric` and `ofiwg/fabtests` for the next release
+  - [ ] Update the libfabric version number in `configure.ac` to `<NEXT_VERSION>a1`
+  - [ ] Update the fabtests version number in `configure.ac` to `<NEXT_VERSION>a1`
+  - [ ] Update the libfabric version number in `include/windows/config.h` to `<NEXT_VERSION>a1`
 - [ ] Send an email to the `ofiwg` mailing list and the `libfabric-users` mailing list announcing the release
