@@ -39,3 +39,34 @@ Non-member contributors. Has read access. Can create pull requests.
 Contribution can be made by creating pull requests, reporting issues, or starting discussions, all at the GitHub site [https://github.com/ofiwg/libfabric](https://github.com/ofiwg/libfabric). 
 
 The recommended way to create pull request is to create a fork of the libfabric repository, make changes to the fork, and choose the **contribute** option when viewing the web page of the forked repo. 
+
+## CI/CD
+
+Multiple CI/CD modules are utilized (per PR/push or scheduled):
+
+* Github workflows for building check on Linux and MacOS, code quality check, man page conversion
+* Appveyor for building check on Windows
+* Intel CI for core, HMEM, verbs, tcp, shm
+* AWS CI for efa
+
+Some components are tested with downstream CI/CD:
+* HPE CI for cxi
+* Cornelis CI for opx
+
+## Security
+
+A few measures are taken to discover security issues in the code:
+
+* Nightly Coverity scan
+* Nightly Code QL scan
+* Build with address sanitizer enabled
+* Run test using address sanitizer enabled build
+
+Security issues are treated with high priority and get fixed in timely manner.
+
+## Release Management
+
+Currently a quarterly release schedule is followed. A new feature release is created in March, June, September, and December each year, usually around 15th of that month. A new feature release is numbered *x.y.0*, where *x* is the major version which is at 2 and will not change for a while and *y* is the minor version that is expected to change for each new feature release.
+
+Bug-fix releases are created when needed. They are numbered *x.y.z*, with *z > 0*. 
+
