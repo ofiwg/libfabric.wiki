@@ -4,6 +4,7 @@
 * [Code of Conduct](https://github.com/ofiwg/libfabric/wiki/Code-of-Conduct)
 * [Coding Style](https://github.com/ofiwg/libfabric/wiki/Coding-Style)
 * [Common OFI Mistakes to Avoid](https://github.com/ofiwg/libfabric/wiki/Common-OFI-Mistakes-to-Avoid)
+* [Governance](https://github.com/ofiwg/libfabric/wiki/Governance)
 * [Protocol Versions](https://github.com/ofiwg/libfabric/wiki/Protocol-Versions)
 * [Provider Feature Matrix](https://github.com/ofiwg/libfabric/wiki/Provider-Feature-Matrix)
 * [Release Procedures](https://github.com/ofiwg/libfabric/wiki/Release-procedures)
