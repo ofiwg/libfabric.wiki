@@ -95,7 +95,7 @@ C = same as that of Core provider.
 
 | **Additional Features**      |psm2|rxd|rxm|shm|tcp|udp|verbs|efa|efa-direct|ucx|psm3|opx|cxi|lnx|
 | ---------------------------- |:--:|:-:|:-:|:-:|:-:|:-:|:---:|:-----:|:------------:|:-:|:--:|:-:|:-:|:-:|
-| FABRIC_DIRECT                |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|✓   |✓  |:x:|:x:|
+| FABRIC_DIRECT                |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|✓   |:x:|:x:|:x:|
 | FI_RM_ENABLED                |✓   |   |✓ |✓  |✓  |✓ |\*   |\*     |\*            |:x:|✓   |✓  |✓ |✓ |
 | Scalable endpoints           |✓   |   |:x:|:x:|:x:|:x:|:x:  |:x:    |:x:           |:x:|✓   |:x:|:x:|:x:|
 | Counters (local operations)  |✓   |✓  |✓ |✓  |✓  |:x:|\*   |✓      |✓             |✓  |✓   |✓  |✓ |:x:|
