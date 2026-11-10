@@ -14,7 +14,7 @@ Decisions are made by consensus, either on the OFIWG meeting or via the *Slack* 
 
 ## Roles
 
-### Administrator
+### Owner / Administrator
 
 Has full access to the repository. Can invite new members. Can change group & security settings.
 
@@ -64,7 +64,9 @@ A few measures are taken to discover security issues in the code:
 * Build with address sanitizer enabled
 * Run test using address sanitizer enabled build
 
-Security issues are treated with high priority and get fixed in timely manner.
+Security [policy](https://github.com/ofiwg/libfabric/security/policy)
+
+Security issues can be reported [here](https://github.com/ofiwg/libfabric/security/advisories).
 
 ## Release Management
 
